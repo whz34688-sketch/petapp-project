@@ -1,0 +1,56 @@
+name: Server CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: petapp
+          POSTGRES_PASSWORD: petapp
+          POSTGRES_DB: petapp_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U petapp -d petapp_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    defaults:
+      run:
+        working-directory: server
+
+    env:
+      NODE_ENV: test
+      DATABASE_URL: postgresql://petapp:petapp@localhost:5432/petapp_test?schema=public
+      DB_POOL_SIZE: 5
+      JWT_SECRET: test-jwt-secret
+      JWT_EXPIRES_IN: 30d
+      CORS_ORIGINS: http://localhost:8081
+      UPLOAD_SIZE_LIMIT_IMAGE: 10mb
+      UPLOAD_SIZE_LIMIT_VIDEO: 100mb
+      PUBLIC_FILE_BASE_URL: http://localhost:3000
+      PET_SEED_IMAGE_BASE: https://example.com/breeds
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+
+      - run: npm ci
+      - run: npx prisma generate
+      - run: npx tsc --noEmit
+      - run: npm test

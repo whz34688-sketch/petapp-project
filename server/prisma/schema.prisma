@@ -1,0 +1,205 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  deviceId     String?  @unique @map("device_id")
+  phone        String?  @unique
+  passwordHash String?  @map("password_hash")
+  nickname     String   @default("")
+  avatarUrl    String?  @map("avatar_url")
+  bio          String   @default("")
+  authProvider String   @default("guest") @map("auth_provider")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  posts            Post[]
+  comments         Comment[]
+  likes            Like[]
+  favorites        Favorite[]
+  following        Follow[]       @relation("UserFollowing")
+  followers        Follow[]       @relation("UserFollowers")
+  conversationsAsA Conversation[] @relation("ConversationUserA")
+  conversationsAsB Conversation[] @relation("ConversationUserB")
+  sentMessages     Message[]
+
+  @@map("users")
+}
+
+model SmsVerification {
+  id        String   @id @default(cuid())
+  phone     String
+  code      String
+  expiresAt DateTime @map("expires_at")
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@index([phone])
+  @@index([phone, createdAt])
+  @@map("sms_verifications")
+}
+
+model Breed {
+  id                 String   @id
+  type               String
+  nameZh             String   @map("name_zh")
+  nameEn             String   @map("name_en")
+  aliases            String[]
+  popularityLevel    String   @map("popularity_level")
+  priceMin           Int      @map("price_min")
+  priceMax           Int      @map("price_max")
+  priceCurrency      String   @default("CNY") @map("price_currency")
+  priceNote          String   @map("price_note") @db.Text
+  size               String
+  colors             String[]
+  filterColors       String[] @default([]) @map("filter_colors")
+  traits             String[]
+  exerciseLevel      String   @map("exercise_level")
+  affectionLevel     String   @map("affection_level")
+  goodForBeginner    Boolean  @map("good_for_beginner")
+  intro              String   @db.Text
+  careHair           String   @map("care_hair") @db.Text
+  careShedding       String   @map("care_shedding") @db.Text
+  careGrooming       String   @map("care_grooming") @db.Text
+  careExercise       String   @map("care_exercise") @db.Text
+  careCharacter      String   @map("care_character") @db.Text
+  careHealth         String   @map("care_health") @db.Text
+  suitableFor        String[] @map("suitable_for")
+  recommendReason    String   @map("recommend_reason") @db.Text
+  sourceNotes        String   @map("source_notes") @db.Text
+  verifyLevel        String   @map("verify_level")
+  manualReviewNeeded Boolean  @map("manual_review_needed")
+  coverUrl           String?  @map("cover_url")
+  galleryUrls        String[] @default([]) @map("gallery_urls")
+  createdAt          DateTime @default(now()) @map("created_at")
+  updatedAt          DateTime @updatedAt @map("updated_at")
+
+  posts Post[]
+
+  @@index([type])
+  @@map("breeds")
+}
+
+model Post {
+  id          String   @id @default(cuid())
+  userId      String   @map("user_id")
+  breedId     String   @map("breed_id")
+  mediaType   String   @map("media_type")
+  mediaUrls   String[] @map("media_urls")
+  coverUrl    String?  @map("cover_url")
+  description String?  @db.Text
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  author    User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  breed     Breed      @relation(fields: [breedId], references: [id], onDelete: Restrict)
+  comments  Comment[]
+  likes     Like[]
+  favorites Favorite[]
+
+  @@index([breedId])
+  @@index([userId])
+  @@index([createdAt])
+  @@map("posts")
+}
+
+model Comment {
+  id        String   @id @default(cuid())
+  postId    String   @map("post_id")
+  userId    String   @map("user_id")
+  content   String   @db.Text
+  createdAt DateTime @default(now()) @map("created_at")
+
+  post   Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+  author User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([postId])
+  @@index([userId])
+  @@map("comments")
+}
+
+model Like {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  postId    String   @map("post_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  post Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, postId])
+  @@index([postId])
+  @@map("likes")
+}
+
+model Favorite {
+  id        String   @id @default(cuid())
+  userId    String   @map("user_id")
+  postId    String   @map("post_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  post Post @relation(fields: [postId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, postId])
+  @@index([postId])
+  @@map("favorites")
+}
+
+model Follow {
+  id          String   @id @default(cuid())
+  followerId  String   @map("follower_id")
+  followingId String   @map("following_id")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  follower  User @relation("UserFollowing", fields: [followerId], references: [id], onDelete: Cascade)
+  following User @relation("UserFollowers", fields: [followingId], references: [id], onDelete: Cascade)
+
+  @@unique([followerId, followingId])
+  @@index([followingId])
+  @@map("follows")
+}
+
+model Conversation {
+  id            String    @id @default(cuid())
+  userAId       String    @map("user_a")
+  userBId       String    @map("user_b")
+  lastMessageAt DateTime? @map("last_message_at")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  userA    User      @relation("ConversationUserA", fields: [userAId], references: [id], onDelete: Cascade)
+  userB    User      @relation("ConversationUserB", fields: [userBId], references: [id], onDelete: Cascade)
+  messages Message[]
+
+  /// Application code always sorts participants before insert so user_a < user_b.
+  @@unique([userAId, userBId])
+  @@index([userAId])
+  @@index([userBId])
+  @@index([lastMessageAt])
+  @@map("conversations")
+}
+
+model Message {
+  id             String   @id @default(cuid())
+  conversationId String   @map("conversation_id")
+  senderId       String   @map("sender_id")
+  type           String
+  content        String   @db.Text
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  conversation Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  sender       User         @relation(fields: [senderId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId])
+  @@index([conversationId, createdAt])
+  @@index([senderId])
+  @@map("messages")
+}

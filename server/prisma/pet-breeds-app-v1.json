@@ -1,0 +1,3508 @@
+﻿[
+    {
+        "id":  "ragdoll",
+        "type":  "cat",
+        "nameZh":  "布偶猫",
+        "nameEn":  "Ragdoll",
+        "aliases":  [
+                        "布偶",
+                        "仙女猫"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  8000,
+        "priceMax":  25000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、花色、繁育背景不同会明显影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "重点色",
+                       "双色",
+                       "手套色",
+                       "蓝色",
+                       "海豹色"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "布偶猫体型大、毛量丰富，性格通常温顺亲人，喜欢与人相处，抱起时身体会比较放松，因此很受家庭用户欢迎。它们外形精致、气质柔和，适合作为室内陪伴型宠物，但需要主人愿意投入日常梳毛与陪伴时间。",
+        "careHair":  "长毛较蓬松，建议每周多次梳理，换毛期频率还要增加，避免打结。",
+        "careShedding":  "掉毛中到高，季节变化时更明显。",
+        "careGrooming":  "通常不需要频繁专业美容，但需要稳定梳毛与基础清洁。",
+        "careExercise":  "运动需求不算高，日常逗猫、猫爬架活动通常足够。",
+        "careCharacter":  "较依赖陪伴，长期缺少互动时可能情绪低落或变得黏人。",
+        "careHealth":  "注意肠胃适应、体重管理和毛球护理，购买前建议关注正规繁育与基础健康筛查。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "有较多陪伴时间的人",
+                            "喜欢安静室内宠物的人"
+                        ],
+        "recommendReason":  "颜值高，亲人又治愈",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普站与中国宠物市场常见报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "maine_coon",
+        "type":  "cat",
+        "nameZh":  "缅因猫",
+        "nameEn":  "Maine Coon",
+        "aliases":  [
+                        "缅因库恩猫"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  8000,
+        "priceMax":  25000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，品相、血统、繁育者信誉会造成较大差异。",
+        "size":  "大型",
+        "colors":  [
+                       "棕虎斑",
+                       "银虎斑",
+                       "纯黑",
+                       "蓝色",
+                       "白色",
+                       "橘色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "蓝灰",
+                             "纯白",
+                             "橘色"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "缅因猫是非常受欢迎的大型猫，外观威风、耳尖有簇毛，体型结实但性格通常友善稳定。它们既有存在感，也相对愿意配合家庭生活，很多人会把它看作“大体型但好相处”的代表品种，适合喜欢大型猫的用户。",
+        "careHair":  "毛发厚实，建议每周多次梳理，重点照顾腹部、颈部和尾巴部位。",
+        "careShedding":  "掉毛中到高，换毛期较明显。",
+        "careGrooming":  "不一定要频繁修剪，但梳毛和清洁频率不能太低。",
+        "careExercise":  "需要一定活动空间和玩具互动，完全无聊的环境不太合适。",
+        "careCharacter":  "通常温和但并非所有个体都特别黏人，建议尊重其节奏与边界感。",
+        "careHealth":  "注意体重控制、关节负担和日常运动，选购时建议关注繁育健康背景。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "喜欢大型宠物的人",
+                            "有一定梳毛耐心的人"
+                        ],
+        "recommendReason":  "体型霸气，性格却温和",
+        "sourceNotes":  "参考 TICA/CFA 品种资料、宠物科普站与常见市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "british_shorthair",
+        "type":  "cat",
+        "nameZh":  "英国短毛猫",
+        "nameEn":  "British Shorthair",
+        "aliases":  [
+                        "英短",
+                        "英短蓝猫"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，蓝色、金渐层等常见配色会因地区和品相波动。",
+        "size":  "标准",
+        "colors":  [
+                       "蓝灰",
+                       "银渐层",
+                       "金渐层",
+                       "白色",
+                       "黑色",
+                       "乳色"
+                   ],
+        "filterColors":  [
+                             "蓝灰",
+                             "纯白",
+                             "纯黑",
+                             "乳色"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "慵懒高贵",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "英国短毛猫外形圆润，脸盘大、被毛厚实，是国内认知度极高的热门猫种。多数个体性格稳、适应力不错，既有可爱的外表，也相对容易融入日常家庭生活，很适合第一次认真考虑养猫的人作为入门选择。",
+        "careHair":  "短毛但毛量密，建议定期梳理，减少浮毛堆积。",
+        "careShedding":  "掉毛中等，换毛期需要加强护理。",
+        "careGrooming":  "通常不需要频繁修剪美容，基础梳毛即可。",
+        "careExercise":  "运动需求偏低，但仍要通过逗猫棒等方式防止发胖。",
+        "careCharacter":  "不少个体更偏安静独立，别过度强抱或打扰休息。",
+        "careHealth":  "注意体重、口腔与日常饮水习惯，选购时关注繁育健康管理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "上班族",
+                            "喜欢安静室内宠物的人"
+                        ],
+        "recommendReason":  "圆脸治愈，性格也稳定",
+        "sourceNotes":  "参考 TICA 热门资料、CFA 品种信息、主流宠物百科及市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "bengal",
+        "type":  "cat",
+        "nameZh":  "孟加拉猫",
+        "nameEn":  "Bengal",
+        "aliases":  [
+                        "豹猫"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  8000,
+        "priceMax":  30000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，花纹质量、血统背景、繁育线对价格影响很大。",
+        "size":  "标准",
+        "colors":  [
+                       "棕色豹纹",
+                       "银色豹纹",
+                       "雪色",
+                       "炭色"
+                   ],
+        "traits":  [
+                       "活泼好动",
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "孟加拉猫以豹纹外观和强烈运动感著称，视觉冲击力很强，是“帅气有气场”类型里非常典型的热门品种。它们通常精力充沛、好奇心强，互动需求高，更适合能接受活跃猫咪、愿意提供空间和陪玩的家庭。",
+        "careHair":  "短毛易打理，日常梳理频率可以低于长毛猫。",
+        "careShedding":  "掉毛通常较轻到中等。",
+        "careGrooming":  "一般不需要频繁美容修剪，基础清洁即可。",
+        "careExercise":  "需要较多活动空间、爬高环境和高频互动玩耍。",
+        "careCharacter":  "好奇心强，可能喜欢翻找和探索，不适合长期单调环境。",
+        "careHealth":  "注意消耗精力和环境安全，挑选时建议关注正规繁育与基础遗传健康信息。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢互动型宠物的人",
+                            "有较多时间陪玩的家庭"
+                        ],
+        "recommendReason":  "颜值野性，互动感很强",
+        "sourceNotes":  "参考 TICA 热门注册品种说明、CFA/TICA 品种资料与主流宠物百科整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "siamese",
+        "type":  "cat",
+        "nameZh":  "暹罗猫",
+        "nameEn":  "Siamese",
+        "aliases":  [
+                        "暹罗"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，重点色表现、血统和地区差异会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "海豹重点色",
+                       "蓝重点色",
+                       "巧克力重点色",
+                       "淡紫重点色"
+                   ],
+        "traits":  [
+                       "可爱粘人",
+                       "聪明通人性",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "暹罗猫辨识度高，拥有重点色被毛和明显的面部色块，性格往往外向、爱表达，对人互动感很强。很多饲养者会觉得它们像“小话痨”，既聪明又黏人，适合喜欢陪伴感明显、愿意和猫频繁互动的家庭。",
+        "careHair":  "短毛较省心，平时简单梳理即可。",
+        "careShedding":  "掉毛通常较轻到中等。",
+        "careGrooming":  "不需要频繁修剪或专业美容。",
+        "careExercise":  "日常需要互动玩具和一定陪玩时间，精神刺激很重要。",
+        "careCharacter":  "叫声和表达欲可能较强，不太适合特别怕吵的家庭。",
+        "careHealth":  "注意情绪陪伴、饮食规律和室内安全，购买前建议关注繁育健康信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "有较多互动时间的人"
+                        ],
+        "recommendReason":  "聪明黏人，互动感很强",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "persian",
+        "type":  "cat",
+        "nameZh":  "波斯猫",
+        "nameEn":  "Persian",
+        "aliases":  [
+                        "波斯"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  4000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，脸型、被毛质量和血统会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "金色",
+                       "银色",
+                       "蓝色",
+                       "黑色",
+                       "奶油色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "蓝灰",
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "波斯猫外观华丽、毛量大，整体气质偏安静优雅，是非常经典的长毛猫品种。它们通常更喜欢舒适稳定的室内环境，不属于高运动类型。虽然颜值很高，但对梳毛、眼部清洁和日常护理要求更高，饲养投入也相对更多。",
+        "careHair":  "长毛厚密，需要高频梳理，否则很容易打结。",
+        "careShedding":  "掉毛较多，换毛期更明显。",
+        "careGrooming":  "通常需要较频繁护理，部分家庭会配合专业洗护修整。",
+        "careExercise":  "运动量偏低，重在提供舒适环境和适度活动。",
+        "careCharacter":  "多数个体偏安静，不适合长期高噪音或过度打扰环境。",
+        "careHealth":  "重点留意眼部清洁、毛球管理与日常呼吸舒适度，选购时更要关注正规繁育。",
+        "suitableFor":  [
+                            "喜欢长毛猫的人",
+                            "有日常护理耐心的人",
+                            "安静家庭"
+                        ],
+        "recommendReason":  "气质优雅，观赏性很强",
+        "sourceNotes":  "参考 CFA 品种资料、主流宠物科普站与常见市场价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "american_shorthair",
+        "type":  "cat",
+        "nameZh":  "美国短毛猫",
+        "nameEn":  "American Shorthair",
+        "aliases":  [
+                        "美短",
+                        "美短银虎斑"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，虎斑与血统背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "银虎斑",
+                       "棕虎斑",
+                       "白色",
+                       "黑色",
+                       "蓝色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "聪明通人性",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "美国短毛猫是家庭接受度很高的经典短毛猫，体格结实、适应力强，许多个体性格稳定，既能独处也能陪伴家庭生活。它们没有过分夸张的护理门槛，整体属于比较平衡、好上手的猫种，因此常被看作新手较容易接受的选择。",
+        "careHair":  "短毛较好打理，定期梳毛有助于减少浮毛。",
+        "careShedding":  "掉毛中等，换毛期会增加。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "日常需要适度玩耍，避免长期吃多动少。",
+        "careCharacter":  "多数个体适应力不错，但仍建议循序渐进适应新环境。",
+        "careHealth":  "注意体重管理、基础体检与日常口腔护理，选购时看重正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "上班族",
+                            "希望猫咪相对省心的人"
+                        ],
+        "recommendReason":  "稳定耐看，日常也省心",
+        "sourceNotes":  "参考 CFA 品种资料、主流宠物百科与普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "russian_blue",
+        "type":  "cat",
+        "nameZh":  "俄罗斯蓝猫",
+        "nameEn":  "Russian Blue",
+        "aliases":  [
+                        "俄蓝"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，品相、眼色和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "蓝灰"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "温柔治愈",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "俄罗斯蓝猫以蓝灰色短毛和清冷气质受到很多人喜爱，整体观感精致、安静、干净。它们通常不算特别闹腾，更偏向稳定型室内伴侣，适合喜欢有一点距离感但又愿意亲近主人的用户，是“安静好看型”热门品种代表之一。",
+        "careHair":  "短毛细密，日常梳理难度较低。",
+        "careShedding":  "掉毛通常较轻到中等。",
+        "careGrooming":  "一般不需要频繁美容修剪。",
+        "careExercise":  "运动需求不高，但仍建议安排基础互动与环境 enrichment。",
+        "careCharacter":  "部分个体对陌生环境较谨慎，适应期需要耐心。",
+        "careHealth":  "注意饮食规律、体重控制与安静环境下的适应过程。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "安静家庭",
+                            "上班族",
+                            "喜欢气质型猫咪的人"
+                        ],
+        "recommendReason":  "气质清冷，养着很治愈",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "scottish_fold",
+        "type":  "cat",
+        "nameZh":  "苏格兰折耳猫",
+        "nameEn":  "Scottish Fold",
+        "aliases":  [
+                        "折耳猫",
+                        "苏折"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，但该品种健康争议较大，实际购买前务必谨慎核查。",
+        "size":  "标准",
+        "colors":  [
+                       "蓝灰",
+                       "白色",
+                       "金渐层",
+                       "银渐层",
+                       "虎斑"
+                   ],
+        "filterColors":  [
+                             "蓝灰",
+                             "纯白",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "苏格兰折耳猫因耳朵向前折叠而拥有极高辨识度，外表可爱、亲和力强，因此在大众认知里热度很高。但这个品种长期存在与骨骼相关的健康争议，选择时不能只看外形。若要考虑饲养，务必把健康与繁育来源放在第一位。",
+        "careHair":  "根据长短毛类型不同而异，短毛型通常更省心，长毛型要增加梳理。",
+        "careShedding":  "掉毛多为中等，长毛个体会更明显。",
+        "careGrooming":  "大多数不需频繁修剪，但基础梳毛和卫生护理必不可少。",
+        "careExercise":  "运动需求偏低，更多是轻量日常互动。",
+        "careCharacter":  "多数个体温顺，但不应因为安静就忽视其身体状态观察。",
+        "careHealth":  "需特别关注行动姿态、关节负担和繁育背景，该品种健康风险建议重点人工复核。",
+        "suitableFor":  [
+                            "重视陪伴感的人",
+                            "愿意谨慎筛选正规来源的人"
+                        ],
+        "recommendReason":  "外表讨喜，但要先看健康",
+        "sourceNotes":  "参考主流宠物科普、折耳健康争议资料与市场常见报价整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "siberian",
+        "type":  "cat",
+        "nameZh":  "西伯利亚猫",
+        "nameEn":  "Siberian",
+        "aliases":  [
+                        "西伯利亚森林猫"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、进口背景和品相会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "棕虎斑",
+                       "银色",
+                       "白色",
+                       "黑色",
+                       "红色",
+                       "蓝色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "聪明通人性",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "西伯利亚猫体型较大，被毛丰厚，外形兼具森林感与亲和力，是兼顾颜值与家庭陪伴属性的热门长毛猫。很多资料会提到它们适应力不错、对家庭成员友好，但作为长毛大型猫，日常梳毛、清洁和空间安排仍然需要主人认真投入。",
+        "careHair":  "长毛较厚，建议每周多次梳理，减少打结与浮毛。",
+        "careShedding":  "掉毛中到高，换毛季更明显。",
+        "careGrooming":  "一般不必频繁修剪，但梳毛和局部清洁不可少。",
+        "careExercise":  "需要适度攀爬和活动空间，不宜长期过于单调。",
+        "careCharacter":  "通常亲人但并非毫无边界，互动要循序渐进。",
+        "careHealth":  "注意毛球、体重和基础体检，挑选时建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "喜欢长毛大猫的人",
+                            "愿意投入护理时间的人"
+                        ],
+        "recommendReason":  "大气耐看，也很有亲和力",
+        "sourceNotes":  "参考 TICA 热门资料、CFA/TICA 品种说明及市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "exotic_shorthair",
+        "type":  "cat",
+        "nameZh":  "异国短毛猫",
+        "nameEn":  "Exotic Shorthair",
+        "aliases":  [
+                        "加菲猫",
+                        "异短"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  4000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，脸版、毛量、繁育背景会明显影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "蓝灰",
+                       "金色",
+                       "银色",
+                       "奶油色",
+                       "虎斑"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "异国短毛猫常被称作“短毛版波斯猫”，外形圆润、表情憨萌，辨识度很高。它们通常比长毛波斯更省打理，但仍保留了温和、安静的家庭陪伴属性。整体属于颜值高、性格比较平稳的热门室内猫种，适合喜欢圆脸型猫咪的人。",
+        "careHair":  "短毛但毛量厚，建议定期梳理，帮助减少浮毛和打结风险。",
+        "careShedding":  "掉毛中等，换毛期会更明显。",
+        "careGrooming":  "通常不需要频繁专业修剪，基础梳毛和面部清洁更重要。",
+        "careExercise":  "运动需求偏低，适合室内陪伴型生活，但仍要日常逗玩防止发胖。",
+        "careCharacter":  "多较安静温和，适合稳定环境，不宜频繁惊扰。",
+        "careHealth":  "重点留意眼鼻周清洁、体重管理和饮食规律，购买时建议关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢安静宠物的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "圆脸可爱，陪伴感稳定",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与中国市场常见报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "norwegian_forest_cat",
+        "type":  "cat",
+        "nameZh":  "挪威森林猫",
+        "nameEn":  "Norwegian Forest Cat",
+        "aliases":  [
+                        "挪威森林"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，体型、毛量和血统背景会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "棕虎斑",
+                       "银虎斑",
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "红色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "温柔治愈",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "挪威森林猫外观很有“森林感”，体型较大、毛量丰富，给人稳重又自然的印象。它们通常不算过分闹腾，兼具一定独立性和家庭适应力。对于喜欢大型长毛猫的人来说，这是颜值和气场都很突出的品种，但护理投入也比短毛猫更高。",
+        "careHair":  "长毛丰厚，需每周多次梳理，重点照顾胸毛、腹毛和尾毛。",
+        "careShedding":  "掉毛中到高，换毛季较明显。",
+        "careGrooming":  "通常不需频繁修剪，但梳毛和基础清洁必须稳定进行。",
+        "careExercise":  "需要一定爬高和活动空间，环境不能太单调。",
+        "careCharacter":  "不少个体比较独立，适合尊重猫咪节奏的家庭。",
+        "careHealth":  "注意体重、毛球护理和基础体检，购买前建议关注正规繁育和遗传健康信息。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "喜欢大型长毛猫的人",
+                            "愿意投入梳毛时间的人"
+                        ],
+        "recommendReason":  "森林气质，外形很有派头",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "abyssinian",
+        "type":  "cat",
+        "nameZh":  "阿比西尼亚猫",
+        "nameEn":  "Abyssinian",
+        "aliases":  [
+                        "阿比"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、繁育线和地区会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "红棕色",
+                       "蓝色",
+                       "浅黄褐色",
+                       "肉桂色"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "聪明通人性",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "阿比西尼亚猫体态轻盈、线条利落，是典型的高活力短毛猫。它们通常聪明、敏捷、好奇心强，对环境探索欲明显，不太适合长期单调或缺乏互动的家庭。如果你喜欢灵活、机敏、参与感强的猫，阿比是很有代表性的选择。",
+        "careHair":  "短毛较省心，平时简单梳理即可。",
+        "careShedding":  "掉毛通常较轻到中等。",
+        "careGrooming":  "一般不需要频繁美容修剪。",
+        "careExercise":  "运动需求高，需要持续陪玩、爬架和环境刺激。",
+        "careCharacter":  "不太适合完全放养式忽视，互动不足时容易无聊。",
+        "careHealth":  "注意饮食规律、日常消耗和定期体检，选购时建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢互动型宠物的人",
+                            "有较多陪玩时间的人"
+                        ],
+        "recommendReason":  "敏捷聪明，互动感很强",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "birman",
+        "type":  "cat",
+        "nameZh":  "伯曼猫",
+        "nameEn":  "Birman",
+        "aliases":  [
+                        "缅甸圣猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，品相、手套色表现和血统会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "海豹重点色",
+                       "蓝重点色",
+                       "巧克力重点色",
+                       "淡紫重点色"
+                   ],
+        "traits":  [
+                       "温柔治愈",
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "伯曼猫有温和的重点色外观和白手套般的脚部特征，气质柔和，通常给人优雅又亲人的印象。它们多偏向稳定的家庭陪伴型猫咪，既不会像高能量猫那样过度活跃，也不算过于冷淡，适合喜欢温柔型猫咪的家庭。",
+        "careHair":  "半长毛，建议每周规律梳理，避免打结。",
+        "careShedding":  "掉毛中等，换毛期会增加。",
+        "careGrooming":  "通常不需要频繁修剪，但日常梳毛要持续。",
+        "careExercise":  "运动量偏低到中等，适合室内生活。",
+        "careCharacter":  "通常较依恋家庭成员，适合有一定陪伴时间的环境。",
+        "careHealth":  "注意毛球管理、口腔护理和基础体检，选购前关注正规繁育信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢温柔猫咪的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "温柔优雅，日常很治愈",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场常见价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "oriental_shorthair",
+        "type":  "cat",
+        "nameZh":  "东方短毛猫",
+        "nameEn":  "Oriental Shorthair",
+        "aliases":  [
+                        "东方短毛"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，花色和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "纯黑",
+                       "白色",
+                       "巧克力色",
+                       "蓝色",
+                       "虎斑",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "纯白",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "聪明通人性",
+                       "活泼好动",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "东方短毛猫线条修长、耳朵大、五官立体，整体气质很有现代感。它们通常继承了暹罗系猫咪爱互动、表达欲强、精力较旺的特点，适合喜欢活泼外向型猫咪的人。对安静、低需求宠物有期待的用户，可能需要谨慎考虑。",
+        "careHair":  "短毛易打理，基础梳理即可。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "需要较多陪玩、跳跃空间和日常互动。",
+        "careCharacter":  "表达欲较强，部分个体较健谈，不适合特别怕吵的家庭。",
+        "careHealth":  "注意情绪陪伴、环境丰富度和基础体检，购买前建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢互动型猫咪的人",
+                            "有较多陪伴时间的人"
+                        ],
+        "recommendReason":  "外形利落，互动感很强",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "devon_rex",
+        "type":  "cat",
+        "nameZh":  "德文卷毛猫",
+        "nameEn":  "Devon Rex",
+        "aliases":  [
+                        "德文",
+                        "德文卷毛"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  6000,
+        "priceMax":  18000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，卷毛质量、体型和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "奶油色",
+                       "虎斑",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "活泼好动",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "德文卷毛猫五官灵动、耳朵大、被毛卷曲，外形很有辨识度。它们通常亲人、活泼、喜欢参与家庭活动，很多饲养者会觉得德文像“小精灵”一样有存在感。相比传统长毛猫，它们的毛发护理方式不同，更重视皮肤和清洁习惯管理。",
+        "careHair":  "卷毛较特殊，不建议粗暴频繁梳理，需温和护理。",
+        "careShedding":  "掉毛通常较轻，但个体差异存在。",
+        "careGrooming":  "一般不需频繁修剪，皮肤与耳部清洁更重要。",
+        "careExercise":  "有一定活力，需要陪玩和互动刺激。",
+        "careCharacter":  "较黏人，适合愿意频繁互动、接受猫咪存在感强的家庭。",
+        "careHealth":  "注意皮肤清洁、耳部卫生和体温保暖，选购前建议关注正规繁育健康信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢互动型猫咪的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "像小精灵，亲人又灵动",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "munchkin",
+        "type":  "cat",
+        "nameZh":  "曼基康矮脚猫",
+        "nameEn":  "Munchkin",
+        "aliases":  [
+                        "矮脚猫",
+                        "曼基康"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  6000,
+        "priceMax":  20000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，腿长表现、品相和繁育背景会影响价格。",
+        "size":  "袖珍",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "虎斑",
+                       "橘色",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰",
+                             "虎斑",
+                             "橘色"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "活泼好动",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "曼基康矮脚猫因为四肢较短而显得格外可爱，是社交平台和大众讨论度很高的热门猫种。它们通常活泼亲人，外形呆萌，容易让人产生强烈喜爱。但由于体型特征特殊，饲养时更应重视体态、跳跃负担和正规繁育来源。",
+        "careHair":  "短毛或长毛型都有，按被毛类型进行基础梳理即可。",
+        "careShedding":  "掉毛轻到中等，长毛型会更明显。",
+        "careGrooming":  "短毛型通常不需频繁美容，长毛型需增加梳毛频率。",
+        "careExercise":  "有一定活动需求，但要注意环境设计，避免过高跳跃负担。",
+        "careCharacter":  "多较亲人，但别因外形可爱而忽视其活动舒适度。",
+        "careHealth":  "重点关注体重、脊背与日常活动负担，购买前建议谨慎核查繁育健康背景。",
+        "suitableFor":  [
+                            "喜欢小体型宠物的人",
+                            "家庭陪伴",
+                            "愿意谨慎筛选正规来源的人"
+                        ],
+        "recommendReason":  "呆萌可爱，治愈感很强",
+        "sourceNotes":  "参考 TICA 品种资料、主流宠物科普与市场报价整理，健康相关建议需谨慎。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "sphynx",
+        "type":  "cat",
+        "nameZh":  "斯芬克斯猫",
+        "nameEn":  "Sphynx",
+        "aliases":  [
+                        "无毛猫",
+                        "加拿大无毛猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  8000,
+        "priceMax":  25000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、皮肤状态和繁育来源会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "粉色",
+                       "灰色",
+                       "黑色",
+                       "白色",
+                       "斑纹色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "纯白"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "斯芬克斯猫因几乎无毛的外观极具辨识度，是话题性非常高的个性品种。它们通常对人依赖感较强，互动欲也不错，但因为缺少被毛保护，日常护理重点与普通猫不同，更需要主人关注皮肤清洁、保暖和生活环境管理。",
+        "careHair":  "几乎无传统被毛护理需求，但皮肤需要规律清洁。",
+        "careShedding":  "基本无明显掉毛，但皮脂清洁压力更高。",
+        "careGrooming":  "不需要梳毛修剪，但洗护和局部清洁频率更关键。",
+        "careExercise":  "有一定互动需求，日常玩耍和陪伴都很重要。",
+        "careCharacter":  "通常亲人，比较依赖家庭互动，不适合长期冷处理。",
+        "careHealth":  "重点注意皮肤、保暖、日晒和卫生环境，购买前建议认真核查正规繁育与健康管理。",
+        "suitableFor":  [
+                            "喜欢个性化宠物的人",
+                            "有较多陪伴时间的人",
+                            "愿意投入护理时间的人"
+                        ],
+        "recommendReason":  "个性十足，亲人又特别",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "british_longhair",
+        "type":  "cat",
+        "nameZh":  "英国长毛猫",
+        "nameEn":  "British Longhair",
+        "aliases":  [
+                        "英长"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，花色、品相和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "蓝灰",
+                       "金渐层",
+                       "银渐层",
+                       "白色",
+                       "奶油色",
+                       "黑色"
+                   ],
+        "filterColors":  [
+                             "蓝灰",
+                             "纯白",
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "慵懒高贵",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "英国长毛猫可以理解为带有英系圆润感和较长被毛的类型，整体形象柔软、蓬松，视觉上很讨喜。它们通常比高能量猫更安静，适合偏室内、节奏稳定的家庭。与英短相比，护理投入会更高一些，但整体仍属较好相处的热门类型。",
+        "careHair":  "长毛较柔软，建议规律梳毛，避免打结和毛球问题。",
+        "careShedding":  "掉毛中到高，换毛期更明显。",
+        "careGrooming":  "不一定需要频繁修剪，但梳毛和清洁不能太松。",
+        "careExercise":  "运动需求偏低，重点是防止发胖。",
+        "careCharacter":  "多数个体偏稳定安静，适合节奏平稳的家庭。",
+        "careHealth":  "注意体重、毛球和基础口腔护理，购买前关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢长毛圆脸猫的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "蓬松治愈，性格也稳当",
+        "sourceNotes":  "参考主流宠物科普、英系猫种资料与中国市场常见报价整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "burmese",
+        "type":  "cat",
+        "nameZh":  "缅甸猫",
+        "nameEn":  "Burmese",
+        "aliases":  [
+                        "缅甸"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、品相和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "棕色",
+                       "蓝色",
+                       "香槟色",
+                       "铂金色"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "缅甸猫通常给人亲人、热情、互动欲强的印象，外表圆润柔和，兼具可爱感和稳定陪伴属性。它们往往喜欢参与家庭生活，不算冷淡型猫咪。对于想要一只亲近主人、日常存在感较强的猫来说，缅甸猫是比较值得考虑的品种。",
+        "careHair":  "短毛较省心，日常梳理简单即可。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "需要日常互动和一定玩耍时间，但总体不算极高运动型。",
+        "careCharacter":  "对陪伴有需求，适合愿意互动、接受猫咪黏人的家庭。",
+        "careHealth":  "注意饮食规律、体重管理和基础体检，购买前关注正规繁育信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢黏人型猫咪的人",
+                            "有较多陪伴时间的人"
+                        ],
+        "recommendReason":  "亲人热情，陪伴感很足",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "turkish_angora",
+        "type":  "cat",
+        "nameZh":  "土耳其安哥拉猫",
+        "nameEn":  "Turkish Angora",
+        "aliases":  [
+                        "安哥拉猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、眼色、血统和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "红色",
+                       "银色",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "土耳其安哥拉猫体态轻盈，毛发丝滑，整体气质优雅灵动。它们通常既有一定亲和力，也保留一定独立性，不属于完全被动陪伴型猫咪。对喜欢精致外形、又希望猫咪有一定机敏感的人来说，这是一种兼顾颜值和个性的选择。",
+        "careHair":  "半长毛，毛发相对轻盈，不易严重打结，但仍建议规律梳理。",
+        "careShedding":  "掉毛中等，换毛期会增加。",
+        "careGrooming":  "通常不需要频繁修剪，重点是日常梳毛与基础清洁。",
+        "careExercise":  "需要适度玩耍和活动空间，保持精神刺激更有利于状态稳定。",
+        "careCharacter":  "不少个体较聪明且有主见，适合接受猫咪有自己节奏的家庭。",
+        "careHealth":  "白色个体的听力情况建议谨慎关注，购买前优先考虑正规繁育与基础健康筛查。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢优雅型猫咪的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "优雅灵动，气质很出众",
+        "sourceNotes":  "参考 TICA/CFA 品种资料、主流宠物科普与市场常见报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "himalayan",
+        "type":  "cat",
+        "nameZh":  "喜马拉雅猫",
+        "nameEn":  "Himalayan",
+        "aliases":  [
+                        "喜马拉雅",
+                        "重点色波斯猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，脸型、重点色表现和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "海豹重点色",
+                       "蓝重点色",
+                       "巧克力重点色",
+                       "淡紫重点色",
+                       "红重点色"
+                   ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "喜马拉雅猫兼具波斯系的长毛华丽感与重点色外观，整体形象精致柔和。它们大多偏室内、安静、节奏缓慢，适合喜欢观赏型和陪伴型猫咪的家庭。但由于被毛和面部护理要求相对更高，整体饲养门槛高于普通短毛猫。",
+        "careHair":  "长毛需要高频梳理，尤其注意胸口、腹部和尾巴位置的打结。",
+        "careShedding":  "掉毛较多，换毛期更明显。",
+        "careGrooming":  "经常需要较细致的日常护理，部分家庭会配合专业洗护。",
+        "careExercise":  "运动需求较低，适合室内安静生活环境。",
+        "careCharacter":  "通常较温和，但不喜欢频繁打扰和过度刺激环境。",
+        "careHealth":  "要重视眼鼻周清洁、毛球管理和体重控制，购买时建议关注正规繁育健康背景。",
+        "suitableFor":  [
+                            "喜欢长毛观赏型猫咪的人",
+                            "安静家庭",
+                            "愿意投入护理时间的人"
+                        ],
+        "recommendReason":  "外形华丽，陪伴感柔和",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "bombay",
+        "type":  "cat",
+        "nameZh":  "孟买猫",
+        "nameEn":  "Bombay",
+        "aliases":  [
+                        "黑豹猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，眼色、被毛光泽和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "纯黑"
+                   ],
+        "filterColors":  [
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "可爱粘人",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "孟买猫以纯黑亮泽被毛和铜色眼睛著称，外形像一只缩小版黑豹，辨识度很高。它们通常亲人、反应灵敏、对家庭互动接受度不错，既有气场也不失黏人属性。对于喜欢深色系外观、又想要陪伴感的用户来说很有吸引力。",
+        "careHair":  "短毛较顺滑，日常梳理负担较轻。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "需要日常互动和一定玩耍时间，但总体不算极高能量型。",
+        "careCharacter":  "多数个体比较愿意亲近人，适合有互动意愿的家庭。",
+        "careHealth":  "注意饮食规律、基础体检和室内安全，购买时建议关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢黑色系宠物的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "黑豹气场，性格却亲人",
+        "sourceNotes":  "参考 TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "american_curl",
+        "type":  "cat",
+        "nameZh":  "美国卷耳猫",
+        "nameEn":  "American Curl",
+        "aliases":  [
+                        "卷耳猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，耳部弯曲程度、品相和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "虎斑",
+                       "双色",
+                       "奶油色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "美国卷耳猫最显著的特征是向后卷曲的耳朵，外形独特但整体气质仍然很亲和。它们通常好奇心不错，愿意参与家庭日常，兼具温和与一定活力。相比特别高能的猫种，美国卷耳更偏平衡型，适合作为家庭陪伴宠物。",
+        "careHair":  "有长短毛类型，按被毛类型进行基础梳理即可。",
+        "careShedding":  "掉毛轻到中等，长毛型会稍更明显。",
+        "careGrooming":  "一般不需频繁美容修剪，但耳部清洁要更细心。",
+        "careExercise":  "需要适量互动和环境刺激，保持活力更好。",
+        "careCharacter":  "通常对家庭成员友好，适合稳定且有互动的生活环境。",
+        "careHealth":  "重点注意耳部护理与基础体检，购买前建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢特殊外形猫咪的人"
+                        ],
+        "recommendReason":  "卷耳有辨识度，性格也友好",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "cornish_rex",
+        "type":  "cat",
+        "nameZh":  "柯尼斯卷毛猫",
+        "nameEn":  "Cornish Rex",
+        "aliases":  [
+                        "柯尼斯卷毛"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，卷毛表现、体型和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "奶油色",
+                       "虎斑",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "聪明通人性",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "柯尼斯卷毛猫拥有非常贴身的卷毛和修长体态，整体看起来灵活又轻盈。它们通常活跃、喜欢互动，对家庭生活参与感强，不太适合完全被忽视的环境。对喜欢“聪明+黏人+有动感”的猫咪类型的人来说，柯尼斯很有吸引力。",
+        "careHair":  "卷毛较特殊，护理宜温和，避免粗暴频繁梳理破坏毛质。",
+        "careShedding":  "掉毛通常较轻，但个体差异存在。",
+        "careGrooming":  "一般不需要传统意义上的频繁美容修剪。",
+        "careExercise":  "运动需求较高，需要持续陪玩和活动空间。",
+        "careCharacter":  "活力强、存在感高，适合有时间互动的家庭。",
+        "careHealth":  "注意皮肤状态、体重管理和日常环境保暖，购买前建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢互动型猫咪的人",
+                            "有较多陪伴时间的人"
+                        ],
+        "recommendReason":  "轻盈活泼，很会和人互动",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "somali",
+        "type":  "cat",
+        "nameZh":  "索马里猫",
+        "nameEn":  "Somali",
+        "aliases":  [
+                        "长毛阿比"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、尾毛表现和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "红棕色",
+                       "蓝色",
+                       "浅黄褐色",
+                       "肉桂色"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "聪明通人性",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "索马里猫常被看作阿比西尼亚猫的长毛版本，拥有蓬松尾巴和灵活机敏的整体气质。它们通常精力旺盛、反应快、喜欢探索，不太适合过于单调的室内环境。对喜欢高参与感、爱运动又不失观赏性的猫咪用户来说，索马里很有魅力。",
+        "careHair":  "中长毛需要规律梳理，尤其注意尾部和腹部毛发。",
+        "careShedding":  "掉毛中等，换毛期更明显。",
+        "careGrooming":  "一般不需频繁修剪，但梳毛频率要稳定。",
+        "careExercise":  "运动需求高，需要大量环境刺激与陪玩时间。",
+        "careCharacter":  "通常好奇心强、精力足，适合接受活跃猫咪的家庭。",
+        "careHealth":  "注意饮食规律、牙口与体重管理，购买前建议关注正规繁育和健康筛查信息。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢高互动宠物的人",
+                            "有较多陪玩时间的人"
+                        ],
+        "recommendReason":  "灵活聪明，外形也很飒",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "ocicat",
+        "type":  "cat",
+        "nameZh":  "奥西猫",
+        "nameEn":  "Ocicat",
+        "aliases":  [
+                        "欧西猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，斑点花纹表现和血统背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "棕斑",
+                       "银斑",
+                       "蓝斑",
+                       "巧克力斑",
+                       "肉桂斑"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "奥西猫外观像野性斑点猫，但本质是家猫品种，兼顾观赏性和互动性。它们通常聪明、好动、对环境变化较敏感，需要丰富的日常刺激和陪伴。对于喜欢“豹纹感”外形、又能接受高互动需求的人来说，是非常有个性的选择。",
+        "careHair":  "短毛较省心，基础梳理即可。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "运动需求高，需要陪玩、跳台和丰富环境刺激。",
+        "careCharacter":  "不适合长期无聊环境，缺少互动可能影响状态。",
+        "careHealth":  "注意体重管理、日常消耗和基础体检，购买前建议关注正规繁育来源。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢豹纹外观的人",
+                            "有较多互动时间的人"
+                        ],
+        "recommendReason":  "斑点外形野性，互动也很强",
+        "sourceNotes":  "参考 TICA/CFA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "egyptian_mau",
+        "type":  "cat",
+        "nameZh":  "埃及猫",
+        "nameEn":  "Egyptian Mau",
+        "aliases":  [
+                        "埃及毛猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  6000,
+        "priceMax":  18000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，斑点表现、血统和繁育来源会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "银色斑点",
+                       "青铜色斑点",
+                       "烟色斑点"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "活泼好动",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "埃及猫以天然斑点被毛和灵敏身手闻名，外观独特，气质偏灵动冷艳。它们往往反应快、活动力强，对环境观察力也高，更适合喜欢有个性、需要互动和空间刺激的用户。相较一般家庭陪伴型猫，埃及猫更偏“欣赏+互动”路线。",
+        "careHair":  "短毛护理难度较低，平时简单梳理即可。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "一般不需要频繁美容修剪。",
+        "careExercise":  "运动需求较高，需要持续陪玩和适当活动空间。",
+        "careCharacter":  "对陌生环境可能较谨慎，适应新环境需要给足安全感。",
+        "careHealth":  "注意体重、运动消耗和基础体检，购买前建议关注正规繁育来源与健康记录。",
+        "suitableFor":  [
+                            "有养宠经验的人",
+                            "喜欢个性化品种的人",
+                            "有较多互动时间的人"
+                        ],
+        "recommendReason":  "天然斑点，灵动又有气场",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "japanese_bobtail",
+        "type":  "cat",
+        "nameZh":  "日本短尾猫",
+        "nameEn":  "Japanese Bobtail",
+        "aliases":  [
+                        "招财猫原型猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，尾型、花色和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "三花",
+                       "黑白",
+                       "白色",
+                       "红白",
+                       "虎斑"
+                   ],
+        "filterColors":  [
+                             "三花",
+                             "纯白",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "活泼好动",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "日本短尾猫最显著的特点是短而卷曲的尾巴，整体形象轻快可爱。它们通常机灵、互动感不错，对家庭生活适应力也比较好。由于外形亲和、花色丰富、气质活泼，日本短尾猫在“可爱型+有识别度”的猫咪里很受欢迎。",
+        "careHair":  "有长短毛类型，按毛长进行基础梳理即可。",
+        "careShedding":  "掉毛轻到中等，长毛型会更明显一些。",
+        "careGrooming":  "大多不需要频繁美容修剪，日常梳毛和卫生维护即可。",
+        "careExercise":  "需要日常互动和一定玩耍时间，保持精神状态更好。",
+        "careCharacter":  "通常适应力较好，但也需要循序渐进熟悉环境。",
+        "careHealth":  "注意体重、口腔护理和基础体检，购买前建议关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢有辨识度猫咪的人"
+                        ],
+        "recommendReason":  "短尾很特别，性格也讨喜",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "turkish_van",
+        "type":  "cat",
+        "nameZh":  "土耳其梵猫",
+        "nameEn":  "Turkish Van",
+        "aliases":  [
+                        "梵猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，花纹、体型和繁育背景会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "白色配红斑",
+                       "白色配奶油斑",
+                       "白色配黑斑",
+                       "白色配蓝斑"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "土耳其梵猫体型较大，身体多为白色，头尾常带有明显色块，外观清爽、辨识度高。它们通常兼具一定独立性和家庭适应力，不是非常黏人的类型，但整体气质大方、存在感强。适合喜欢大型、清爽配色猫咪的家庭用户。",
+        "careHair":  "半长毛较顺，不算特别容易严重打结，但仍需规律梳理。",
+        "careShedding":  "掉毛中等，换毛期会增加。",
+        "careGrooming":  "一般不需要频繁修剪，重点在日常梳毛和卫生清洁。",
+        "careExercise":  "需要适度活动空间和玩具互动，避免环境过于单调。",
+        "careCharacter":  "通常较有主见，适合能接受猫咪保留独立性的家庭。",
+        "careHealth":  "注意基础体检、体重控制和正规繁育来源，白色个体建议额外关注基础听力情况。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢大型清爽型猫咪的人"
+                        ],
+        "recommendReason":  "外形清爽，气质很大方",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "chartreux",
+        "type":  "cat",
+        "nameZh":  "沙特尔猫",
+        "nameEn":  "Chartreux",
+        "aliases":  [
+                        "夏特尔猫",
+                        "沙特尔蓝猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，眼色、毛质和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "蓝灰"
+                   ],
+        "filterColors":  [
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  true,
+        "intro":  "沙特尔猫以蓝灰色被毛和稳重安静的气质受到关注，整体感觉内敛耐看。它们通常不是特别高调的互动型猫咪，更偏向稳定型陪伴。对于喜欢低饱和度外观、安静节奏和不太吵闹的养宠体验的人来说，是很有吸引力的品种。",
+        "careHair":  "短毛较密，建议定期梳理，帮助减少浮毛。",
+        "careShedding":  "掉毛中等，换毛期会更明显。",
+        "careGrooming":  "一般不需要频繁美容修剪。",
+        "careExercise":  "运动需求偏低，适合室内较安静环境。",
+        "careCharacter":  "多数个体比较沉稳，不宜长期高噪音和频繁刺激。",
+        "careHealth":  "注意体重控制、基础体检和日常饮食规律，购买前关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "安静家庭",
+                            "上班族",
+                            "喜欢低调气质型猫咪的人"
+                        ],
+        "recommendReason":  "安静耐看，气质很沉稳",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场常见报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "selkirk_rex",
+        "type":  "cat",
+        "nameZh":  "塞尔凯克卷毛猫",
+        "nameEn":  "Selkirk Rex",
+        "aliases":  [
+                        "塞尔凯克卷毛"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，卷毛表现、毛长和繁育背景会影响价格。",
+        "size":  "标准",
+        "colors":  [
+                       "白色",
+                       "黑色",
+                       "蓝色",
+                       "奶油色",
+                       "虎斑",
+                       "双色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑",
+                             "蓝灰",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "塞尔凯克卷毛猫以蓬松卷毛和柔和表情闻名，整体气质像“卷毛绒球”，非常有亲和力。它们通常节奏较稳，陪伴感不错，不是特别高能量的类型。对于喜欢卷毛、想要温和型家庭陪伴宠物的人来说，是兼顾个性和治愈感的选择。",
+        "careHair":  "卷毛蓬松，需要温和梳理和规律清洁，避免毛质受损或打结。",
+        "careShedding":  "掉毛中等，毛量较多时更需要护理。",
+        "careGrooming":  "不一定要频繁修剪，但被毛护理细致度要高于普通短毛猫。",
+        "careExercise":  "运动需求偏低到中等，适合室内日常互动生活。",
+        "careCharacter":  "多数个体较温和，适合稳定、陪伴型家庭环境。",
+        "careHealth":  "注意皮肤和被毛状态、体重管理及基础体检，购买前建议关注正规繁育来源。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢卷毛猫咪的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "卷毛蓬松，看着就很治愈",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物百科与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "singapura",
+        "type":  "cat",
+        "nameZh":  "新加坡猫",
+        "nameEn":  "Singapura",
+        "aliases":  [
+                        "狮城猫"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  5000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，体型、眼型和繁育背景会影响价格。",
+        "size":  "袖珍",
+        "colors":  [
+                       "棕褐色",
+                       "米色",
+                       "象牙色"
+                   ],
+        "traits":  [
+                       "可爱粘人",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "新加坡猫体型小巧，眼睛大，表情灵动，是非常有“袖珍感”的热门小体型猫种之一。它们通常既亲人又机敏，对家庭生活参与度不错，适合喜欢小巧精致、互动感适中的猫咪用户。整体观感可爱，日常也较容易融入家庭生活。",
+        "careHair":  "短毛易打理，基础梳理即可。",
+        "careShedding":  "掉毛较轻到中等。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "需要适量玩耍和互动，保持状态更好。",
+        "careCharacter":  "多较灵敏，适合稳定且有人陪伴的环境。",
+        "careHealth":  "注意饮食规律、基础体检和体重管理，购买前建议关注正规繁育信息。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢小体型宠物的人",
+                            "室内养宠用户"
+                        ],
+        "recommendReason":  "小巧灵动，特别讨人喜欢",
+        "sourceNotes":  "参考 CFA/TICA 品种资料、主流宠物科普与市场参考价格整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "french_bulldog",
+        "type":  "dog",
+        "nameZh":  "法国斗牛犬",
+        "nameEn":  "French Bulldog",
+        "aliases":  [
+                        "法斗"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  6000,
+        "priceMax":  20000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、血统、品相和繁育背景会明显影响价格。",
+        "size":  "小型",
+        "colors":  [
+                       "奶油色",
+                       "驼色",
+                       "虎斑",
+                       "黑白花",
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "虎斑",
+                             "纯白"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "法国斗牛犬体型小巧、表情丰富，耳朵立起后辨识度很高，是城市家庭里非常受欢迎的陪伴犬。它们通常亲人、黏人、对家庭互动接受度高，不需要太大活动空间，适合室内生活，但饲养时要特别留意呼吸舒适度和夏季环境管理。",
+        "careHair":  "短毛好打理，平时定期梳理和擦拭即可。",
+        "careShedding":  "掉毛中等，换季时会更明显。",
+        "careGrooming":  "通常不需要频繁美容修剪，重点是皮肤褶皱和耳部清洁。",
+        "careExercise":  "运动需求较低，短时间散步和轻度玩耍通常足够。",
+        "careCharacter":  "比较依赖陪伴，长时间独处可能会焦虑或无聊。",
+        "careHealth":  "注意夏季防中暑、体重控制、呼吸舒适度以及面部褶皱清洁。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓饲养",
+                            "家庭陪伴",
+                            "陪伴时间较多的人"
+                        ],
+        "recommendReason":  "体型小巧，陪伴感很强",
+        "sourceNotes":  "综合主流犬种资料、宠物医院科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "labrador_retriever",
+        "type":  "dog",
+        "nameZh":  "拉布拉多寻回犬",
+        "nameEn":  "Labrador Retriever",
+        "aliases":  [
+                        "拉布拉多",
+                        "拉拉"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、血统、繁育背景和训练基础会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "黑色",
+                       "黄色",
+                       "巧克力色"
+                   ],
+        "filterColors":  [
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "聪明通人性",
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "拉布拉多寻回犬是家庭认知度极高的经典大型犬，性格通常稳定友善，愿意配合训练，也很重视与人的互动。它们常被用作陪伴犬、导盲犬和工作犬，说明服从性和可塑性都不错。不过作为中大型活力犬，日常运动和体重管理一定不能忽视。",
+        "careHair":  "短毛但毛量不少，建议规律梳理，尤其换毛期要加强。",
+        "careShedding":  "掉毛中到高，季节性换毛明显。",
+        "careGrooming":  "通常不需要频繁专业美容，洗护和梳毛为主。",
+        "careExercise":  "运动需求高，需要稳定散步、奔跑和互动训练。",
+        "careCharacter":  "精力较旺，幼犬期可能比较好动，需要耐心引导。",
+        "careHealth":  "注意体重、关节负担、耳部清洁和幼犬期正确运动量控制。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢大型犬的人",
+                            "有日常遛狗时间的人"
+                        ],
+        "recommendReason":  "聪明友善，家庭接受度高",
+        "sourceNotes":  "综合主流犬种百科、宠物医院科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "golden_retriever",
+        "type":  "dog",
+        "nameZh":  "金毛寻回犬",
+        "nameEn":  "Golden Retriever",
+        "aliases":  [
+                        "金毛"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、毛量、骨量和繁育背景会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "金色",
+                       "浅金色",
+                       "深金色",
+                       "奶油色"
+                   ],
+        "traits":  [
+                       "温柔治愈",
+                       "聪明通人性",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "金毛寻回犬以温顺、亲人和高配合度闻名，是很多家庭心中的“理想陪伴犬”。它们外形阳光、表情友善，对人和孩子通常都较有耐心，适合作为家庭宠物饲养。但金毛并不是低需求犬种，日常运动、梳毛和体重管理都需要持续投入。",
+        "careHair":  "中长毛需要规律梳理，特别是胸毛、尾巴和后腿部位。",
+        "careShedding":  "掉毛较多，换毛期更明显。",
+        "careGrooming":  "不一定要频繁精修，但洗护、吹干和梳毛投入较高。",
+        "careExercise":  "运动需求高，建议每天有足够散步和玩耍时间。",
+        "careCharacter":  "通常很亲人，但幼犬阶段也会贪玩、兴奋，需要训练边界。",
+        "careHealth":  "注意关节负担、体重、耳部清洁和皮肤护理，避免长期过胖。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "有孩子的家庭",
+                            "有日常运动时间的人"
+                        ],
+        "recommendReason":  "温柔亲人，家庭陪伴感强",
+        "sourceNotes":  "综合主流犬种资料、宠物科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "german_shepherd",
+        "type":  "dog",
+        "nameZh":  "德国牧羊犬",
+        "nameEn":  "German Shepherd Dog",
+        "aliases":  [
+                        "德牧",
+                        "德国黑背"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，工作线、展示线、血统和训练基础会显著影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "黑棕",
+                       "全黑",
+                       "狼灰色",
+                       "黑红色"
+                   ],
+        "filterColors":  [
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "聪明通人性",
+                       "帅气有气场",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "德国牧羊犬以聪明、服从性高和工作能力强著称，是警犬、护卫犬和家庭伴侣犬里都很有代表性的品种。它们通常忠诚且学习能力强，但精力、训练和管理要求都不低，更适合愿意投入时间做训练和陪伴的主人。",
+        "careHair":  "双层毛，建议规律梳理，减少浮毛堆积。",
+        "careShedding":  "掉毛高，换毛期尤其明显。",
+        "careGrooming":  "一般不需要频繁专业美容，重点在梳毛、洗护和基础清洁。",
+        "careExercise":  "运动需求很高，需要足够散步、训练和精神刺激。",
+        "careCharacter":  "保护欲和警惕性较强，需要从小做好社会化与边界训练。",
+        "careHealth":  "重点注意关节负担、体重管理和规律运动，避免长期缺乏活动。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "愿意系统训练狗的人",
+                            "有较多遛狗时间的人"
+                        ],
+        "recommendReason":  "聪明忠诚，训练潜力很强",
+        "sourceNotes":  "综合主流犬种协会资料、宠物科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "poodle",
+        "type":  "dog",
+        "nameZh":  "贵宾犬",
+        "nameEn":  "Poodle",
+        "aliases":  [
+                        "贵宾",
+                        "泰迪",
+                        "贵妇犬"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，体型、颜色、品相和繁育背景会影响价格；“泰迪”在国内多指修剪造型或红棕色贵宾。",
+        "size":  "小型",
+        "colors":  [
+                       "红棕色",
+                       "黑色",
+                       "白色",
+                       "灰色",
+                       "杏色",
+                       "巧克力色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "纯白"
+                         ],
+        "traits":  [
+                       "聪明通人性",
+                       "可爱粘人",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "贵宾犬聪明、学习能力强，外形可塑性高，是国内非常受欢迎的家庭宠物犬之一。它们对人友好，训练反馈好，也比较适合小体型家庭养犬需求。相比很多掉毛重的犬种，贵宾的毛发管理重点在修剪和梳理，而不是单纯掉毛问题。",
+        "careHair":  "卷毛需要规律梳理，避免打结，护理不能偷懒。",
+        "careShedding":  "通常掉毛较少，但并不等于完全无毛发护理压力。",
+        "careGrooming":  "需要较频繁美容修剪和清洁，是日常维护重点。",
+        "careExercise":  "运动需求中等，每天散步和互动玩耍较重要。",
+        "careCharacter":  "聪明但也容易学坏，需要稳定规则和训练边界。",
+        "careHealth":  "注意口腔、耳部、毛结和体重管理，美容频率要保持稳定。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓饲养",
+                            "家庭陪伴",
+                            "喜欢小型犬的人"
+                        ],
+        "recommendReason":  "聪明好训，造型也很多变",
+        "sourceNotes":  "综合主流犬种资料、宠物医院科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "dachshund",
+        "type":  "dog",
+        "nameZh":  "腊肠犬",
+        "nameEn":  "Dachshund",
+        "aliases":  [
+                        "腊肠狗",
+                        "香肠狗"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，毛型、体型和繁育背景会影响价格。",
+        "size":  "小型",
+        "colors":  [
+                       "红色",
+                       "黑棕",
+                       "巧克力色",
+                       "斑点色",
+                       "奶油色"
+                   ],
+        "traits":  [
+                       "可爱粘人",
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "腊肠犬身体细长、四肢较短，外形非常有辨识度，在小型犬里人气一直很高。它们通常勇敢、机灵，对主人很有感情，也很适合家庭陪伴。但因为身体结构特殊，日常生活中要注意脊背负担，不能过度上下跳跃。",
+        "careHair":  "根据短毛、长毛、刚毛型不同而不同，短毛型最省心。",
+        "careShedding":  "掉毛轻到中等，长毛型相对更明显。",
+        "careGrooming":  "短毛型通常不需要频繁美容，长毛和刚毛型护理需求更高。",
+        "careExercise":  "有一定活动需求，但要避免过度跳跃和脊背压力过大。",
+        "careCharacter":  "有主见，部分个体会比较固执，需要耐心训练。",
+        "careHealth":  "重点注意脊背和体重管理，尽量减少频繁爬高跳下。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓饲养",
+                            "家庭陪伴",
+                            "喜欢小型犬的人"
+                        ],
+        "recommendReason":  "辨识度高，性格也很有趣",
+        "sourceNotes":  "综合主流犬种百科、宠物科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "beagle",
+        "type":  "dog",
+        "nameZh":  "比格犬",
+        "nameEn":  "Beagle",
+        "aliases":  [
+                        "米格鲁猎兔犬",
+                        "米格鲁"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  1500,
+        "priceMax":  6000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、体型和繁育背景会影响价格。",
+        "size":  "中型",
+        "colors":  [
+                       "三色",
+                       "黄白",
+                       "红白",
+                       "柠檬白"
+                   ],
+        "filterColors":  [
+                             "三花"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "可爱粘人",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "比格犬外形亲切、表情活泼，在家庭用户中认知度很高。它们通常开朗、精力旺盛，对气味很敏感，也比较贪吃。比格适合喜欢活泼型中小犬的人，但因为运动量和探索欲都不低，饲养时需要较稳定的遛狗和训练投入。",
+        "careHair":  "短毛较省心，日常梳理即可。",
+        "careShedding":  "掉毛中等，换季时更明显。",
+        "careGrooming":  "通常不需要频繁美容修剪，耳部清洁要重视。",
+        "careExercise":  "运动需求较高，需要稳定遛狗和释放精力。",
+        "careCharacter":  "嗅觉驱动明显，外出时容易被气味吸引，召回训练很重要。",
+        "careHealth":  "注意体重、耳部清洁和日常运动量，避免长期吃多动少。",
+        "suitableFor":  [
+                            "喜欢活泼犬的人",
+                            "有日常遛狗时间的人",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "活泼外向，很有陪伴感",
+        "sourceNotes":  "综合主流犬种资料、宠物科普与中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "rottweiler",
+        "type":  "dog",
+        "nameZh":  "罗威纳犬",
+        "nameEn":  "Rottweiler",
+        "aliases":  [
+                        "罗威纳"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，骨量、血统和训练基础会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "黑棕"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "罗威纳犬外形强壮，气场很足，是典型的力量感犬种。它们通常对家庭忠诚，训练意愿也不错，但因为体型大、力量强、保护欲明显，饲养门槛并不低。更适合愿意认真做社会化训练、能稳定管理大型犬的家庭。",
+        "careHair":  "短毛护理相对简单，定期梳理即可。",
+        "careShedding":  "掉毛中等，换毛期会更明显。",
+        "careGrooming":  "一般不需要频繁美容修剪。",
+        "careExercise":  "运动需求中等到高，需要规律散步和基础训练。",
+        "careCharacter":  "保护欲和警惕性较强，必须重视社会化和行为引导。",
+        "careHealth":  "注意关节、体重和运动强度控制，大型犬幼年期更要避免过度负担。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "愿意系统训练狗的人",
+                            "喜欢大型护卫型犬的人"
+                        ],
+        "recommendReason":  "力量感强，忠诚度也很高",
+        "sourceNotes":  "综合主流犬种资料、宠物科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "bulldog",
+        "type":  "dog",
+        "nameZh":  "英国斗牛犬",
+        "nameEn":  "Bulldog",
+        "aliases":  [
+                        "英斗",
+                        "英斗犬"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  5000,
+        "priceMax":  18000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，品相、颜色和繁育背景会明显影响价格。",
+        "size":  "中型",
+        "colors":  [
+                       "白色",
+                       "驼色",
+                       "虎斑",
+                       "红白",
+                       "花色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "英国斗牛犬外形敦实、表情憨厚，给人一种稳重又有反差萌的感觉。它们多数时候节奏偏慢，室内陪伴属性较强，不是高运动需求犬种。但因为体型结构和呼吸特点，饲养时要格外注意环境温度、体重和日常舒适度管理。",
+        "careHair":  "短毛较易打理，定期梳理和清洁即可。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "不需要频繁专业美容，褶皱清洁和基础皮肤护理更重要。",
+        "careExercise":  "运动需求较低，适合短时间散步和轻度活动。",
+        "careCharacter":  "多数个体亲人安静，但也不喜欢被过度折腾。",
+        "careHealth":  "重点注意夏季防热、呼吸舒适度、体重控制和面部褶皱卫生。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "室内养犬用户",
+                            "喜欢沉稳型犬的人"
+                        ],
+        "recommendReason":  "憨厚稳重，反差萌很强",
+        "sourceNotes":  "综合主流犬种资料、宠物科普与中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "german_shorthaired_pointer",
+        "type":  "dog",
+        "nameZh":  "德国短毛指示犬",
+        "nameEn":  "German Shorthaired Pointer",
+        "aliases":  [
+                        "德短",
+                        "德国短毛猎犬"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，血统、工作线背景和训练基础会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "肝色",
+                       "肝白花",
+                       "肝色斑点",
+                       "黑白花"
+                   ],
+        "traits":  [
+                       "活泼好动",
+                       "聪明通人性",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "德国短毛指示犬是高能量、学习能力强的运动型犬种，体态利落、精力充沛，在海外家庭犬和运动犬领域都很受欢迎。它们通常亲人、敏捷、训练反馈好，但对活动量要求很高，不适合喜欢安静或遛狗时间有限的家庭。",
+        "careHair":  "短毛较省心，定期梳理和清洁即可。",
+        "careShedding":  "掉毛中等，季节变化时会更明显。",
+        "careGrooming":  "通常不需要频繁美容修剪。",
+        "careExercise":  "运动需求很高，需要长时间遛狗、奔跑和训练消耗。",
+        "careCharacter":  "如果长期精力无处释放，可能出现兴奋、拆家或行为问题。",
+        "careHealth":  "注意关节、运动负荷和耳部清洁，适合有充足活动安排的主人。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢户外活动的人",
+                            "有较多遛狗时间的人"
+                        ],
+        "recommendReason":  "精力充沛，运动能力很强",
+        "sourceNotes":  "综合主流犬种百科、宠物科普和中国普通宠物级市场报价整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "pembroke_welsh_corgi",
+        "type":  "dog",
+        "nameZh":  "彭布罗克威尔士柯基犬",
+        "nameEn":  "Pembroke Welsh Corgi",
+        "aliases":  [
+                        "柯基",
+                        "短腿柯基"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，毛色、血统和繁育背景会影响价格。",
+        "size":  "小型",
+        "colors":  [
+                       "黄白",
+                       "三色",
+                       "红白",
+                       "黑棕白"
+                   ],
+        "filterColors":  [
+                             "三花"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "聪明通人性",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "柯基犬体型矮小、屁股圆润，表情活泼可爱，在家庭宠物中非常受欢迎。它们通常聪明、精力不错，也比较黏人。不过柯基仍然属于牧牛犬系，精力和运动需求比很多人想象的要高。",
+        "careHair":  "双层毛需要定期梳理，尤其换毛期。",
+        "careShedding":  "掉毛较多，换毛期明显。",
+        "careGrooming":  "一般不需要频繁美容修剪，梳毛是主要护理。",
+        "careExercise":  "需要稳定散步和玩耍，避免长期缺乏运动。",
+        "careCharacter":  "有时比较固执，需要从小进行基础训练。",
+        "careHealth":  "注意脊背压力、体重管理和关节健康。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴",
+                            "喜欢小型犬的人"
+                        ],
+        "recommendReason":  "屁股可爱，性格也活泼",
+        "sourceNotes":  "综合犬种协会资料与宠物科普整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "australian_shepherd",
+        "type":  "dog",
+        "nameZh":  "澳大利亚牧羊犬",
+        "nameEn":  "Australian Shepherd",
+        "aliases":  [
+                        "澳牧"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  4000,
+        "priceMax":  15000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，花色和血统会影响价格。",
+        "size":  "中型",
+        "colors":  [
+                       "蓝陨石",
+                       "红陨石",
+                       "黑白",
+                       "红白"
+                   ],
+        "traits":  [
+                       "聪明通人性",
+                       "活泼好动",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "澳大利亚牧羊犬以聪明和敏捷著称，是运动能力很强的牧羊犬。它们学习能力高，对训练反应好，但精力消耗需求也很高。适合喜欢户外运动或愿意投入训练的主人。",
+        "careHair":  "中长毛需要定期梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "一般不需要频繁修剪。",
+        "careExercise":  "运动需求很高，需要大量活动。",
+        "careCharacter":  "精力旺盛，需要训练和任务感。",
+        "careHealth":  "注意关节和运动强度控制。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢运动的人"
+                        ],
+        "recommendReason":  "聪明敏捷，运动能力强",
+        "sourceNotes":  "综合犬种协会资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "yorkshire_terrier",
+        "type":  "dog",
+        "nameZh":  "约克夏梗",
+        "nameEn":  "Yorkshire Terrier",
+        "aliases":  [
+                        "约克夏"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "蓝棕色"
+                   ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "约克夏梗体型小巧，毛发丝滑，外观精致，是很受欢迎的小型伴侣犬。它们通常亲人、活泼，适合城市家庭。",
+        "careHair":  "毛发较长，需要定期梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期修剪和美容。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "性格活泼，有时较警觉。",
+        "careHealth":  "注意牙齿护理和体重。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓",
+                            "喜欢小型犬的人"
+                        ],
+        "recommendReason":  "体型小巧，气质优雅",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "cavalier_king_charles_spaniel",
+        "type":  "dog",
+        "nameZh":  "骑士查理王小猎犬",
+        "nameEn":  "Cavalier King Charles Spaniel",
+        "aliases":  [
+                        "骑士犬"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  4000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "三色",
+                       "红白",
+                       "黑棕"
+                   ],
+        "filterColors":  [
+                             "三花"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "骑士查理王小猎犬性格温柔，表情柔和，非常适合家庭陪伴。它们通常对人友好，也比较容易适应家庭生活。",
+        "careHair":  "中长毛需要定期梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "需要基础修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "温顺亲人，适合陪伴。",
+        "careHealth":  "注意耳部清洁和体重管理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "性格温柔，非常亲人",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "doberman_pinscher",
+        "type":  "dog",
+        "nameZh":  "杜宾犬",
+        "nameEn":  "Doberman Pinscher",
+        "aliases":  [
+                        "杜宾"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "黑棕",
+                       "红棕"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "杜宾犬体型修长、气质威严，是非常典型的护卫犬种。它们聪明、警觉，对主人忠诚，但训练和管理要求较高。",
+        "careHair":  "短毛较好打理。",
+        "careShedding":  "掉毛较轻。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "运动需求高。",
+        "careCharacter":  "保护欲强，需要良好训练。",
+        "careHealth":  "注意关节与运动量控制。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢大型犬的人"
+                        ],
+        "recommendReason":  "气场强，忠诚度高",
+        "sourceNotes":  "综合犬种协会资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "miniature_schnauzer",
+        "type":  "dog",
+        "nameZh":  "迷你雪纳瑞",
+        "nameEn":  "Miniature Schnauzer",
+        "aliases":  [
+                        "雪纳瑞"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，毛色、血统、繁育背景会影响价格。",
+        "size":  "小型",
+        "colors":  [
+                       "椒盐色",
+                       "黑色",
+                       "黑银色",
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "纯白"
+                         ],
+        "traits":  [
+                       "聪明通人性",
+                       "可爱粘人",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "迷你雪纳瑞外形有标志性的胡须和眉毛，辨识度很高，是家庭宠物中很受欢迎的小型犬之一。它们通常聪明、警觉、对主人依恋感强，同时也具备一定看家能力。",
+        "careHair":  "毛发较硬，需要规律梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期美容修剪。",
+        "careExercise":  "运动需求中等，每天散步即可满足。",
+        "careCharacter":  "警觉性较高，容易吠叫，需要适当训练。",
+        "careHealth":  "注意皮肤护理、体重控制和口腔健康。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "小体型但很有个性",
+        "sourceNotes":  "综合犬种百科与宠物科普资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "boxer",
+        "type":  "dog",
+        "nameZh":  "拳师犬",
+        "nameEn":  "Boxer",
+        "aliases":  [
+                        "拳师"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "黄褐色",
+                       "虎斑"
+                   ],
+        "filterColors":  [
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "拳师犬肌肉发达、表情丰富，是精力充沛的运动型犬种。它们通常对家庭忠诚、对主人非常依恋，但需要足够的运动与训练。",
+        "careHair":  "短毛易打理。",
+        "careShedding":  "掉毛较轻。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "需要大量运动和活动。",
+        "careCharacter":  "活力强，需要稳定训练。",
+        "careHealth":  "注意关节和体重管理。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢运动的人"
+                        ],
+        "recommendReason":  "活力十足，非常忠诚",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "great_dane",
+        "type":  "dog",
+        "nameZh":  "大丹犬",
+        "nameEn":  "Great Dane",
+        "aliases":  [
+                        "大丹"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "巨型",
+        "colors":  [
+                       "黑色",
+                       "蓝色",
+                       "花斑",
+                       "黄褐色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "大丹犬是世界上体型最大的犬种之一，但性格通常温和友善。它们气场强、存在感高，适合有空间和经验的主人。",
+        "careHair":  "短毛易护理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "运动需求中等。",
+        "careCharacter":  "温和但体型巨大，需要稳定训练。",
+        "careHealth":  "注意关节、胃扭转风险和体重管理。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "有空间的家庭"
+                        ],
+        "recommendReason":  "体型巨大但性格温和",
+        "sourceNotes":  "综合犬种百科资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "siberian_husky",
+        "type":  "dog",
+        "nameZh":  "西伯利亚哈士奇",
+        "nameEn":  "Siberian Husky",
+        "aliases":  [
+                        "哈士奇",
+                        "二哈"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "黑白",
+                       "灰白",
+                       "红白",
+                       "纯白"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "哈士奇以蓝眼睛和狼系外观闻名，是网络上非常知名的犬种。它们精力旺盛、独立性强，需要大量运动和训练。",
+        "careHair":  "双层毛，需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "不需要频繁修剪。",
+        "careExercise":  "需要大量运动。",
+        "careCharacter":  "比较独立，训练难度较高。",
+        "careHealth":  "注意运动量和体重管理。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢运动的人"
+                        ],
+        "recommendReason":  "颜值高但精力旺盛",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "pomeranian",
+        "type":  "dog",
+        "nameZh":  "博美犬",
+        "nameEn":  "Pomeranian",
+        "aliases":  [
+                        "博美"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "橘色",
+                       "白色",
+                       "黑色",
+                       "奶油色"
+                   ],
+        "filterColors":  [
+                             "橘色",
+                             "纯白",
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "博美犬体型小巧、毛发蓬松，外形非常可爱，是城市家庭里很受欢迎的小型犬。它们通常活泼、警觉。",
+        "careHair":  "长毛需要定期梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "需要定期修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "比较警觉，容易吠叫。",
+        "careHealth":  "注意牙齿和体重管理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓"
+                        ],
+        "recommendReason":  "小巧可爱，非常讨喜",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "border_collie",
+        "type":  "dog",
+        "nameZh":  "边境牧羊犬",
+        "nameEn":  "Border Collie",
+        "aliases":  [
+                        "边牧"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "中型",
+        "colors":  [
+                       "黑白",
+                       "蓝陨石",
+                       "红白"
+                   ],
+        "traits":  [
+                       "聪明通人性",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "边境牧羊犬被认为是最聪明的犬种之一，学习能力非常强。它们精力旺盛，需要大量运动和训练。",
+        "careHair":  "中长毛，需要定期梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "不需要频繁修剪。",
+        "careExercise":  "运动需求非常高。",
+        "careCharacter":  "需要任务感和训练。",
+        "careHealth":  "注意关节和运动强度。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢训练狗的人"
+                        ],
+        "recommendReason":  "智商极高，非常好训练",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "boston_terrier",
+        "type":  "dog",
+        "nameZh":  "波士顿梗",
+        "nameEn":  "Boston Terrier",
+        "aliases":  [
+                        "波士顿犬"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，颜色、血统、繁育背景会影响价格。",
+        "size":  "小型",
+        "colors":  [
+                       "黑白",
+                       "虎斑白"
+                   ],
+        "filterColors":  [
+                             "黑白",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "波士顿梗外形像小绅士，脸部黑白配色很有辨识度。它们通常亲人、性格友好，适合家庭陪伴和城市生活。",
+        "careHair":  "短毛护理简单。",
+        "careShedding":  "掉毛较轻。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "通常温顺亲人。",
+        "careHealth":  "注意呼吸舒适度和体重控制。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "表情可爱，性格温和",
+        "sourceNotes":  "综合犬种协会资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "bichon_frise",
+        "type":  "dog",
+        "nameZh":  "比熊犬",
+        "nameEn":  "Bichon Frise",
+        "aliases":  [
+                        "比熊"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "比熊犬毛发蓬松，外形像小棉花球，非常讨人喜欢。它们通常活泼亲人，是很受欢迎的小型伴侣犬。",
+        "careHair":  "卷毛需要规律梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期美容修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "亲人友好。",
+        "careHealth":  "注意眼部和口腔护理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "像棉花糖一样可爱",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "samoyed",
+        "type":  "dog",
+        "nameZh":  "萨摩耶犬",
+        "nameEn":  "Samoyed",
+        "aliases":  [
+                        "萨摩耶",
+                        "微笑天使"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "萨摩耶以标志性的“微笑表情”和雪白毛发闻名，是非常受欢迎的家庭犬。它们通常友好亲人，但运动需求较高。",
+        "careHair":  "双层毛，需要频繁梳理。",
+        "careShedding":  "掉毛非常多。",
+        "careGrooming":  "需要较多洗护和梳毛。",
+        "careExercise":  "运动需求较高。",
+        "careCharacter":  "友好但精力旺盛。",
+        "careHealth":  "注意体重和毛发护理。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "喜欢大型犬的人"
+                        ],
+        "recommendReason":  "微笑表情，非常治愈",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "shiba_inu",
+        "type":  "dog",
+        "nameZh":  "柴犬",
+        "nameEn":  "Shiba Inu",
+        "aliases":  [
+                        "柴柴"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "中型",
+        "colors":  [
+                       "赤色",
+                       "黑褐色",
+                       "胡麻色",
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "柴犬是日本传统犬种，外形像小狐狸，表情很有个性。它们独立性较强，但对主人也很忠诚。",
+        "careHair":  "双层毛，需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "运动需求中等。",
+        "careCharacter":  "性格独立，需要耐心训练。",
+        "careHealth":  "注意体重和关节健康。",
+        "suitableFor":  [
+                            "有养犬经验的人"
+                        ],
+        "recommendReason":  "表情独特，非常有个性",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "akita",
+        "type":  "dog",
+        "nameZh":  "秋田犬",
+        "nameEn":  "Akita",
+        "aliases":  [
+                        "秋田"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "赤色",
+                       "白色",
+                       "虎斑"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "帅气有气场",
+                       "聪明通人性"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "秋田犬体型高大，气质沉稳，是日本著名犬种之一。它们对主人忠诚，但独立性较强。",
+        "careHair":  "双层毛，需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "不需要频繁修剪。",
+        "careExercise":  "运动需求中等。",
+        "careCharacter":  "警觉性强，需要训练。",
+        "careHealth":  "注意关节和体重。",
+        "suitableFor":  [
+                            "有养犬经验的人"
+                        ],
+        "recommendReason":  "忠诚沉稳，气场很强",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "alaskan_malamute",
+        "type":  "dog",
+        "nameZh":  "阿拉斯加雪橇犬",
+        "nameEn":  "Alaskan Malamute",
+        "aliases":  [
+                        "阿拉斯加"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，体型、血统与繁育背景会影响价格。",
+        "size":  "大型",
+        "colors":  [
+                       "黑白",
+                       "灰白",
+                       "红白"
+                   ],
+        "traits":  [
+                       "帅气有气场",
+                       "活泼好动"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "阿拉斯加雪橇犬体型壮硕、毛量丰富，是经典雪橇犬之一。外形威武但性格通常温和，对家庭成员友好。不过它们精力较旺盛，对活动空间和运动量要求较高。",
+        "careHair":  "厚重双层毛需要定期梳理。",
+        "careShedding":  "掉毛较多，换毛期明显。",
+        "careGrooming":  "不需要频繁修剪，但洗护与梳毛较费时间。",
+        "careExercise":  "需要较多运动和户外活动。",
+        "careCharacter":  "独立性较强，需要耐心训练。",
+        "careHealth":  "注意体重、关节和高温环境。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "喜欢大型犬的人"
+                        ],
+        "recommendReason":  "威武外形，雪橇犬代表",
+        "sourceNotes":  "综合犬种百科与宠物科普资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "maltese",
+        "type":  "dog",
+        "nameZh":  "马尔济斯犬",
+        "nameEn":  "Maltese",
+        "aliases":  [
+                        "马尔济斯"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "马尔济斯犬毛发细长柔顺，外形优雅。性格通常温顺、亲人，是经典的小型伴侣犬之一。",
+        "careHair":  "长毛需要经常梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期美容修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "依赖主人陪伴。",
+        "careHealth":  "注意眼部护理和牙齿健康。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市公寓"
+                        ],
+        "recommendReason":  "优雅可爱的小型伴侣犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "west_highland_white_terrier",
+        "type":  "dog",
+        "nameZh":  "西高地白梗",
+        "nameEn":  "West Highland White Terrier",
+        "aliases":  [
+                        "西高地"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯白"
+                         ],
+        "traits":  [
+                       "活泼好动",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "西高地白梗体型小巧、毛色洁白，表情可爱。性格活泼开朗，对家庭成员友好。",
+        "careHair":  "毛发需要定期梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期修剪。",
+        "careExercise":  "每天适量散步即可。",
+        "careCharacter":  "性格活泼。",
+        "careHealth":  "注意皮肤护理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "白色毛发很有辨识度",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "basenji",
+        "type":  "dog",
+        "nameZh":  "巴仙吉犬",
+        "nameEn":  "Basenji",
+        "aliases":  [
+                        "刚果犬"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "中型",
+        "colors":  [
+                       "红白",
+                       "黑白"
+                   ],
+        "traits":  [
+                       "聪明通人性",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "巴仙吉犬来自非洲，以不爱吠叫而闻名。它们性格独立、敏捷，需要一定训练经验。",
+        "careHair":  "短毛较好打理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "不需要频繁美容。",
+        "careExercise":  "运动需求较高。",
+        "careCharacter":  "独立性强。",
+        "careHealth":  "注意运动与饮食平衡。",
+        "suitableFor":  [
+                            "有养犬经验的人"
+                        ],
+        "recommendReason":  "少吠叫，气质独特",
+        "sourceNotes":  "综合犬种百科整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "chow_chow",
+        "type":  "dog",
+        "nameZh":  "松狮犬",
+        "nameEn":  "Chow Chow",
+        "aliases":  [
+                        "松狮"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2500,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "中型",
+        "colors":  [
+                       "红色",
+                       "黑色",
+                       "奶油色",
+                       "蓝色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "蓝灰"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "中",
+        "goodForBeginner":  false,
+        "intro":  "松狮犬拥有厚厚的毛发和独特的“蓝舌头”，外形像小狮子。性格独立沉稳，对主人忠诚。",
+        "careHair":  "毛量大，需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "需要定期护理。",
+        "careExercise":  "运动需求不高。",
+        "careCharacter":  "较独立。",
+        "careHealth":  "注意皮肤护理与体重。",
+        "suitableFor":  [
+                            "有养犬经验的人"
+                        ],
+        "recommendReason":  "像小狮子一样威风",
+        "sourceNotes":  "综合犬种百科整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "newfoundland",
+        "type":  "dog",
+        "nameZh":  "纽芬兰犬",
+        "nameEn":  "Newfoundland",
+        "aliases":  [
+                        "纽芬兰"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  12000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间，体型、血统和繁育背景会影响价格。",
+        "size":  "巨型",
+        "colors":  [
+                       "黑色",
+                       "棕色",
+                       "黑白"
+                   ],
+        "filterColors":  [
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "纽芬兰犬体型巨大但性格温和，被很多人称为“温柔巨人”。它们通常对家庭成员非常友好，也很有耐心。",
+        "careHair":  "厚重长毛需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "需要较多毛发护理。",
+        "careExercise":  "需要稳定散步与活动。",
+        "careCharacter":  "通常温顺亲人。",
+        "careHealth":  "注意关节负担与体重管理。",
+        "suitableFor":  [
+                            "有养犬经验的人",
+                            "有较大空间的家庭"
+                        ],
+        "recommendReason":  "温柔巨人型犬种",
+        "sourceNotes":  "综合犬种百科、宠物科普资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "irish_setter",
+        "type":  "dog",
+        "nameZh":  "爱尔兰雪达犬",
+        "nameEn":  "Irish Setter",
+        "aliases":  [
+                        "红雪达"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  2500,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "大型",
+        "colors":  [
+                       "红色"
+                   ],
+        "traits":  [
+                       "活泼好动",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "高",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "爱尔兰雪达犬以红色长毛和优雅体态闻名，是典型的运动型猎犬。它们精力旺盛、需要大量活动。",
+        "careHair":  "长毛需要定期梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "需要基础修剪。",
+        "careExercise":  "运动需求较高。",
+        "careCharacter":  "精力充沛。",
+        "careHealth":  "注意关节与体重管理。",
+        "suitableFor":  [
+                            "喜欢运动的人"
+                        ],
+        "recommendReason":  "优雅红色长毛犬",
+        "sourceNotes":  "综合犬种百科资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "whippet",
+        "type":  "dog",
+        "nameZh":  "惠比特犬",
+        "nameEn":  "Whippet",
+        "aliases":  [
+                        "小灵缇"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  2500,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "中型",
+        "colors":  [
+                       "黑白",
+                       "灰色",
+                       "虎斑",
+                       "棕色"
+                   ],
+        "filterColors":  [
+                             "虎斑"
+                         ],
+        "traits":  [
+                       "温柔治愈",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "惠比特犬体型修长、速度极快，是著名的小型灵缇犬。它们性格温和、安静，适合家庭陪伴。",
+        "careHair":  "短毛护理简单。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "不需要美容修剪。",
+        "careExercise":  "需要适量奔跑活动。",
+        "careCharacter":  "温顺安静。",
+        "careHealth":  "注意保暖和体重管理。",
+        "suitableFor":  [
+                            "家庭陪伴",
+                            "城市养犬"
+                        ],
+        "recommendReason":  "优雅安静的陪伴犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "saint_bernard",
+        "type":  "dog",
+        "nameZh":  "圣伯纳犬",
+        "nameEn":  "Saint Bernard",
+        "aliases":  [
+                        "圣伯纳"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  10000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "巨型",
+        "colors":  [
+                       "白棕",
+                       "红白"
+                   ],
+        "traits":  [
+                       "温柔治愈",
+                       "帅气有气场"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  false,
+        "intro":  "圣伯纳犬体型巨大、表情憨厚，是经典救援犬形象。它们通常温顺友好，对家庭成员非常包容。",
+        "careHair":  "毛量较多，需要定期梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "需要基础护理。",
+        "careExercise":  "运动需求中等。",
+        "careCharacter":  "温和友好。",
+        "careHealth":  "注意关节和体重。",
+        "suitableFor":  [
+                            "有养犬经验的人"
+                        ],
+        "recommendReason":  "憨厚温柔的巨型犬",
+        "sourceNotes":  "综合犬种百科整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "italian_greyhound",
+        "type":  "dog",
+        "nameZh":  "意大利灵缇犬",
+        "nameEn":  "Italian Greyhound",
+        "aliases":  [
+                        "意大利小灵缇"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  3000,
+        "priceMax":  9000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "灰色",
+                       "黑色",
+                       "米色"
+                   ],
+        "filterColors":  [
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "意大利灵缇犬体型纤细优雅，气质高贵。性格温顺安静，是比较安静的小型伴侣犬。",
+        "careHair":  "短毛易打理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "不需要美容。",
+        "careExercise":  "需要适量运动。",
+        "careCharacter":  "性格温顺。",
+        "careHealth":  "注意保暖和关节。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市家庭"
+                        ],
+        "recommendReason":  "优雅纤细的灵缇犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "shih_tzu",
+        "type":  "dog",
+        "nameZh":  "西施犬",
+        "nameEn":  "Shih Tzu",
+        "aliases":  [
+                        "西施"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "金白",
+                       "黑白",
+                       "棕白"
+                   ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "西施犬是经典的小型伴侣犬之一，毛发长而柔顺，外形优雅。性格温和，非常适合家庭陪伴。",
+        "careHair":  "长毛需要频繁梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要定期美容。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "亲人温顺。",
+        "careHealth":  "注意眼部护理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "经典温顺伴侣犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "chihuahua",
+        "type":  "dog",
+        "nameZh":  "吉娃娃",
+        "nameEn":  "Chihuahua",
+        "aliases":  [
+                        "吉娃娃犬"
+                    ],
+        "popularityLevel":  "高",
+        "priceMin":  1500,
+        "priceMax":  7000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "棕色",
+                       "黑色",
+                       "白色"
+                   ],
+        "filterColors":  [
+                             "纯黑",
+                             "纯白"
+                         ],
+        "traits":  [
+                       "可爱粘人",
+                       "慵懒高贵"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "吉娃娃是世界上体型最小的犬种之一，外形精致，性格活泼，对主人依恋度很高。",
+        "careHair":  "短毛护理简单。",
+        "careShedding":  "掉毛较轻。",
+        "careGrooming":  "不需要美容。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "对主人依赖较高。",
+        "careHealth":  "注意保暖和牙齿护理。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "城市家庭"
+                        ],
+        "recommendReason":  "体型最小的宠物犬",
+        "sourceNotes":  "综合犬种百科资料整理。",
+        "verifyLevel":  "高",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "pekingese",
+        "type":  "dog",
+        "nameZh":  "京巴犬",
+        "nameEn":  "Pekingese",
+        "aliases":  [
+                        "北京犬"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  1500,
+        "priceMax":  6000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "金色",
+                       "白色",
+                       "黑色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "京巴犬是中国传统犬种之一，外形威严、毛发浓密。性格沉稳、忠诚。",
+        "careHair":  "长毛需要梳理。",
+        "careShedding":  "掉毛较多。",
+        "careGrooming":  "需要定期修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "性格沉稳。",
+        "careHealth":  "注意呼吸舒适度。",
+        "suitableFor":  [
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "中国传统宠物犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "papillon",
+        "type":  "dog",
+        "nameZh":  "蝴蝶犬",
+        "nameEn":  "Papillon",
+        "aliases":  [
+                        "蝶耳犬"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "白棕",
+                       "白黑"
+                   ],
+        "traits":  [
+                       "聪明通人性",
+                       "可爱粘人"
+                   ],
+        "exerciseLevel":  "中",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "蝴蝶犬因耳朵像蝴蝶翅膀而得名。体型小巧、聪明活泼，是非常适合家庭的伴侣犬。",
+        "careHair":  "长毛需要梳理。",
+        "careShedding":  "掉毛中等。",
+        "careGrooming":  "需要基础护理。",
+        "careExercise":  "运动需求中等。",
+        "careCharacter":  "活泼聪明。",
+        "careHealth":  "注意牙齿健康。",
+        "suitableFor":  [
+                            "新手养宠",
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "蝴蝶耳朵非常可爱",
+        "sourceNotes":  "综合犬种百科整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    },
+    {
+        "id":  "lhasa_apso",
+        "type":  "dog",
+        "nameZh":  "拉萨犬",
+        "nameEn":  "Lhasa Apso",
+        "aliases":  [
+                        "拉萨"
+                    ],
+        "popularityLevel":  "中",
+        "priceMin":  2000,
+        "priceMax":  8000,
+        "priceCurrency":  "CNY",
+        "priceNote":  "普通宠物级市场参考区间。",
+        "size":  "小型",
+        "colors":  [
+                       "金色",
+                       "白色",
+                       "黑色"
+                   ],
+        "filterColors":  [
+                             "纯白",
+                             "纯黑"
+                         ],
+        "traits":  [
+                       "慵懒高贵",
+                       "温柔治愈"
+                   ],
+        "exerciseLevel":  "低",
+        "affectionLevel":  "高",
+        "goodForBeginner":  true,
+        "intro":  "拉萨犬原产于西藏地区，是传统的小型伴侣犬。外形优雅，性格独立但忠诚。",
+        "careHair":  "长毛需要定期梳理。",
+        "careShedding":  "掉毛较少。",
+        "careGrooming":  "需要美容修剪。",
+        "careExercise":  "运动需求较低。",
+        "careCharacter":  "性格稳重。",
+        "careHealth":  "注意眼部护理。",
+        "suitableFor":  [
+                            "家庭陪伴"
+                        ],
+        "recommendReason":  "优雅安静的小型犬",
+        "sourceNotes":  "综合犬种资料整理。",
+        "verifyLevel":  "中",
+        "manualReviewNeeded":  true
+    }
+]

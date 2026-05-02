@@ -1,0 +1,9 @@
+services:
+  app:
+    restart: always
+    environment:
+      NODE_ENV: production
+
+  postgres:
+    restart: always
+    ports: !reset []
