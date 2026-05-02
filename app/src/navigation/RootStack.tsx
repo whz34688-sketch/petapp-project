@@ -14,6 +14,7 @@ import PostDetailScreen from '../screens/post/PostDetailScreen';
 import LoginScreen from '../screens/auth/LoginScreen';
 import SetPasswordScreen from '../screens/auth/SetPasswordScreen';
 import ForgotPasswordScreen from '../screens/auth/ForgotPasswordScreen';
+import RegisterScreen from '../screens/auth/RegisterScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -47,6 +48,7 @@ const RootStack = () => {
       <Stack.Group screenOptions={{ presentation: 'modal' }}>
         <Stack.Screen name="PublishModal" component={PublishScreen} />
         <Stack.Screen name="Login" component={LoginScreen} options={{ presentation: 'modal' }} />
+        <Stack.Screen name="Register" component={RegisterScreen} options={{ presentation: 'modal' }} />
       </Stack.Group>
     </Stack.Navigator>
   );

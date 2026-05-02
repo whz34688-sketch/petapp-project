@@ -1,6 +1,7 @@
 import express, { Router, type Request } from "express";
 import fs from "node:fs";
 import path from "node:path";
+import { prisma } from "../db";
 import { env } from "../env";
 import { authRequired } from "../middleware/auth";
 import { asyncHandler, HttpError, requireAuthUser } from "../utils/http";
@@ -91,6 +92,17 @@ function validateUploadSize(contentType: string, bytes: number) {
   }
 }
 
+async function canBypassMediaGate(userId: string) {
+  if (!env.enableAdminMediaUpload) return false;
+
+  const user = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { authProvider: true },
+  });
+
+  return user?.authProvider === "admin";
+}
+
 router.get(
   "/presign",
   authRequired,
@@ -101,7 +113,20 @@ router.get(
       typeof req.query.content_type === "string"
         ? req.query.content_type
         : "application/octet-stream";
-    const key = `uploads/${currentUser.id}/${Date.now()}-${Math.random()
+    const normalizedContentType = contentType.toLowerCase();
+    const imageUploadBlocked = normalizedContentType.startsWith("image/") && !env.enableImageUpload;
+    const videoUploadBlocked = normalizedContentType.startsWith("video/") && !env.enableVideoUpload;
+    const adminBypass =
+      (imageUploadBlocked || videoUploadBlocked) && (await canBypassMediaGate(currentUser.id));
+
+    if (!adminBypass && imageUploadBlocked) {
+      throw new HttpError(403, "内测阶段暂未开放图片上传", "IMAGE_UPLOAD_DISABLED");
+    }
+    if (!adminBypass && videoUploadBlocked) {
+      throw new HttpError(403, "内测阶段暂未开放视频上传", "VIDEO_UPLOAD_DISABLED");
+    }
+
+    const key = `petapp-dev/uploads/${currentUser.id}/${Date.now()}-${Math.random()
       .toString(36)
       .slice(2)}${safeExt(filename)}`;
     const fileUrl = isCosConfigured() ? `${publicBaseUrl()}/${key}` : localFileUrl(req, key);

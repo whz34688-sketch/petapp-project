@@ -9,7 +9,7 @@ export interface User {
   nickname: string;
   avatarUrl?: string | null;
   bio?: string;
-  authProvider?: 'guest' | 'phone' | string;
+  authProvider?: 'guest' | 'phone' | 'invite' | string;
   followingCount?: number;
   followerCount?: number;
   likedCount?: number;
@@ -48,6 +48,16 @@ export const verifySmsCode = async (phone: string, code: string) => {
 
 export const loginWithPassword = async (phone: string, password: string) => {
   const response = await api.post('/auth/login', { phone, password });
+  const { token, user } = response.data;
+
+  await AsyncStorage.setItem('token', token);
+  await AsyncStorage.setItem('user', JSON.stringify(user));
+
+  return { token, user };
+};
+
+export const registerWithInvite = async (phone: string, inviteCode: string, password: string) => {
+  const response = await api.post('/auth/register', { phone, inviteCode, password });
   const { token, user } = response.data;
 
   await AsyncStorage.setItem('token', token);

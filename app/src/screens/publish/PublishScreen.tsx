@@ -8,6 +8,7 @@ import { Breed } from '../../services/breeds';
 import { getPresignedUrl, uploadToCos } from '../../services/upload';
 import { createPost } from '../../services/posts';
 import { useLoginGuard } from '../../hooks/useLoginGuard';
+import { config } from '../../config';
 
 const PublishScreen = () => {
   const navigation = useNavigation<any>();
@@ -17,8 +18,15 @@ const PublishScreen = () => {
   const [selectedBreed, setSelectedBreed] = useState<Breed | null>(null);
   const [description, setDescription] = useState('');
   const [uploading, setUploading] = useState(false);
+  const mediaUploadEnabled = mode === 'image' ? config.enableImageUpload : config.enableVideoUpload;
+  const publishDisabled = uploading || media.length === 0;
 
   const pickMedia = async () => {
+    if (!mediaUploadEnabled) {
+      Alert.alert('提示', '内测阶段暂未开放');
+      return;
+    }
+
     const result = await ImagePicker.launchImageLibraryAsync({
       mediaTypes: mode === 'image' ? ImagePicker.MediaTypeOptions.Images : ImagePicker.MediaTypeOptions.Videos,
       allowsMultipleSelection: mode === 'image',
@@ -28,6 +36,15 @@ const PublishScreen = () => {
 
     if (!result.canceled) {
       setMedia(result.assets.map(asset => asset.uri));
+    }
+  };
+
+  const handleModePress = (nextMode: 'image' | 'video') => {
+    setMode(nextMode);
+    setMedia([]);
+    const enabled = nextMode === 'image' ? config.enableImageUpload : config.enableVideoUpload;
+    if (!enabled) {
+      Alert.alert('提示', '内测阶段暂未开放');
     }
   };
 
@@ -82,8 +99,8 @@ const PublishScreen = () => {
           <Ionicons name="close" size={28} color="#333" />
         </TouchableOpacity>
         <Text style={styles.headerTitle}>发布内容</Text>
-        <TouchableOpacity onPress={handlePublish} disabled={uploading}>
-          <Text style={[styles.publishBtnText, uploading && { color: '#999' }]}>
+        <TouchableOpacity onPress={handlePublish} disabled={publishDisabled}>
+          <Text style={[styles.publishBtnText, publishDisabled && styles.publishBtnTextDisabled]}>
             {uploading ? '上传中...' : '发布'}
           </Text>
         </TouchableOpacity>
@@ -92,16 +109,40 @@ const PublishScreen = () => {
       <ScrollView style={styles.content}>
         <View style={styles.modeSwitch}>
           <TouchableOpacity 
-            style={[styles.modeBtn, mode === 'image' && styles.modeBtnActive]}
-            onPress={() => { setMode('image'); setMedia([]); }}
+            style={[
+              styles.modeBtn,
+              mode === 'image' && styles.modeBtnActive,
+              !config.enableImageUpload && styles.modeBtnDisabled,
+            ]}
+            onPress={() => handleModePress('image')}
           >
-            <Text style={[styles.modeText, mode === 'image' && styles.modeTextActive]}>图片</Text>
+            <Text
+              style={[
+                styles.modeText,
+                mode === 'image' && styles.modeTextActive,
+                !config.enableImageUpload && styles.modeTextDisabled,
+              ]}
+            >
+              图片
+            </Text>
           </TouchableOpacity>
           <TouchableOpacity 
-            style={[styles.modeBtn, mode === 'video' && styles.modeBtnActive]}
-            onPress={() => { setMode('video'); setMedia([]); }}
+            style={[
+              styles.modeBtn,
+              mode === 'video' && styles.modeBtnActive,
+              !config.enableVideoUpload && styles.modeBtnDisabled,
+            ]}
+            onPress={() => handleModePress('video')}
           >
-            <Text style={[styles.modeText, mode === 'video' && styles.modeTextActive]}>视频</Text>
+            <Text
+              style={[
+                styles.modeText,
+                mode === 'video' && styles.modeTextActive,
+                !config.enableVideoUpload && styles.modeTextDisabled,
+              ]}
+            >
+              视频
+            </Text>
           </TouchableOpacity>
         </View>
 
@@ -116,8 +157,14 @@ const PublishScreen = () => {
               </View>
             ))}
             {media.length < (mode === 'image' ? 5 : 1) && (
-              <TouchableOpacity style={styles.addMediaBtn} onPress={pickMedia}>
-                <Ionicons name="add" size={40} color="#DDD" />
+              <TouchableOpacity
+                style={[styles.addMediaBtn, !mediaUploadEnabled && styles.addMediaBtnDisabled]}
+                onPress={pickMedia}
+              >
+                <Ionicons name="add" size={34} color={mediaUploadEnabled ? '#DDD' : '#BBB'} />
+                {!mediaUploadEnabled && (
+                  <Text style={styles.disabledHint}>内测阶段暂未开放</Text>
+                )}
               </TouchableOpacity>
             )}
           </ScrollView>
@@ -159,6 +206,9 @@ const styles = StyleSheet.create({
     color: '#FF8C00',
     fontWeight: 'bold',
   },
+  publishBtnTextDisabled: {
+    color: '#999',
+  },
   content: {
     paddingHorizontal: 20,
   },
@@ -178,12 +228,18 @@ const styles = StyleSheet.create({
   modeBtnActive: {
     backgroundColor: 'white',
   },
+  modeBtnDisabled: {
+    opacity: 0.55,
+  },
   modeText: {
     color: '#666',
   },
   modeTextActive: {
     color: '#333',
     fontWeight: 'bold',
+  },
+  modeTextDisabled: {
+    color: '#999',
   },
   mediaContainer: {
     flexDirection: 'row',
@@ -215,6 +271,18 @@ const styles = StyleSheet.create({
     borderStyle: 'dashed',
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  addMediaBtnDisabled: {
+    backgroundColor: '#F7F7F7',
+    borderColor: '#E5E5E5',
+  },
+  disabledHint: {
+    color: '#999',
+    fontSize: 12,
+    lineHeight: 16,
+    marginTop: 4,
+    textAlign: 'center',
+    width: 82,
   },
   descriptionInput: {
     height: 150,

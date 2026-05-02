@@ -1,5 +1,5 @@
 import React from 'react';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { createBottomTabNavigator, type BottomTabBarButtonProps } from '@react-navigation/bottom-tabs';
 import { Ionicons } from '@expo/vector-icons';
 import { View, TouchableOpacity, StyleSheet } from 'react-native';
 import MainScreen from '../screens/tool/MainScreen';
@@ -9,14 +9,16 @@ import ProfileScreen from '../screens/profile/ProfileScreen';
 
 const Tab = createBottomTabNavigator();
 
-const CustomPublishButton = ({ children, onPress }: { children: React.ReactNode; onPress?: (e: any) => void }) => (
+const CustomPublishButton = ({ accessibilityState, onPress }: BottomTabBarButtonProps) => (
   <TouchableOpacity
+    accessibilityRole="button"
+    accessibilityState={accessibilityState}
     style={styles.publishButtonWrapper}
     onPress={onPress}
     activeOpacity={0.8}
   >
     <View style={styles.publishButton}>
-      {children}
+      <Ionicons name="add" size={38} color="#fff" />
     </View>
   </TouchableOpacity>
 );
@@ -56,6 +58,7 @@ const BottomTabs = () => {
         component={View} // Dummy component
         options={{
           tabBarLabel: '',
+          tabBarShowLabel: false,
           tabBarButton: (props) => (
             <CustomPublishButton {...props} />
           ),
@@ -75,14 +78,14 @@ const BottomTabs = () => {
 
 const styles = StyleSheet.create({
   publishButtonWrapper: {
-    top: -20,
+    top: -22,
     justifyContent: 'center',
     alignItems: 'center',
   },
   publishButton: {
-    width: 60,
-    height: 60,
-    borderRadius: 30,
+    width: 64,
+    height: 64,
+    borderRadius: 32,
     backgroundColor: '#FF8C00',
     justifyContent: 'center',
     alignItems: 'center',

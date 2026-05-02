@@ -60,6 +60,7 @@ function matchWhere(row: Row, where: Row = {}): boolean {
     if (value && typeof value === "object" && !Array.isArray(value) && !(value instanceof Date)) {
       if ("notIn" in value) return !value.notIn.includes(row[key]);
       if ("gt" in value) return row[key] > value.gt;
+      if ("lt" in value) return row[key] < value.lt;
     }
 
     return row[key] === value;
@@ -95,6 +96,7 @@ class InMemoryPrisma {
   follows: Row[] = [];
   comments: Row[] = [];
   smsVerifications: Row[] = [];
+  inviteCodes: Row[] = [];
   conversations: Row[] = [];
   messages: Row[] = [];
 
@@ -107,6 +109,7 @@ class InMemoryPrisma {
     this.follows = [];
     this.comments = [];
     this.smsVerifications = [];
+    this.inviteCodes = [];
     this.conversations = [];
     this.messages = [];
     this.breeds = (breedsJson as any[]).map(createBreed);
@@ -220,6 +223,45 @@ class InMemoryPrisma {
       if (!verification) throw new Error("SMS verification not found");
       Object.assign(verification, args.data, { updatedAt: now() });
       return { ...verification };
+    },
+  };
+
+  inviteCode = {
+    upsert: async (args: Row) => {
+      let inviteCode = this.inviteCodes.find((row) => row.code === args.where.code);
+      if (inviteCode) {
+        Object.assign(inviteCode, args.update);
+      } else {
+        inviteCode = {
+          id: createId("invite", this.counters),
+          code: args.create.code,
+          maxUses: args.create.maxUses ?? 1,
+          usedCount: args.create.usedCount ?? 0,
+          expiresAt: args.create.expiresAt ?? null,
+          createdAt: now(),
+        };
+        this.inviteCodes.push(inviteCode);
+      }
+      return { ...inviteCode };
+    },
+    findUnique: async (args: Row) => {
+      const inviteCode =
+        this.inviteCodes.find(
+          (row) => row.id === args.where.id || row.code === args.where.code,
+        ) ?? null;
+      return inviteCode ? { ...inviteCode } : null;
+    },
+    updateMany: async (args: Row) => {
+      let count = 0;
+      for (const inviteCode of this.inviteCodes) {
+        if (!matchWhere(inviteCode, args.where)) continue;
+        const nextUsedCount = args.data.usedCount?.increment
+          ? inviteCode.usedCount + args.data.usedCount.increment
+          : args.data.usedCount ?? inviteCode.usedCount;
+        Object.assign(inviteCode, args.data, { usedCount: nextUsedCount });
+        count += 1;
+      }
+      return { count };
     },
   };
 
@@ -466,6 +508,8 @@ class InMemoryPrisma {
       };
     },
   };
+
+  $transaction = async <T>(handler: (tx: any) => Promise<T>) => handler(this);
 
   $disconnect = async () => undefined;
 }

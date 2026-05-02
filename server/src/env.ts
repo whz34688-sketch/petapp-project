@@ -12,6 +12,7 @@ const DEFAULT_IMAGE_UPLOAD_LIMIT = 10 * 1024 * 1024;
 const DEFAULT_VIDEO_UPLOAD_LIMIT = 100 * 1024 * 1024;
 
 type NodeEnv = "development" | "test" | "production";
+type SmsProvider = "mock" | "tencent";
 
 function readString(name: string, defaultValue = "") {
   return (process.env[name] ?? defaultValue).trim();
@@ -43,6 +44,17 @@ function readSizeBytes(name: string, defaultValue: number) {
   return value * multiplier;
 }
 
+function readBoolean(name: string, defaultValue: boolean) {
+  const raw = process.env[name];
+  if (raw === undefined || raw.trim() === "") return defaultValue;
+
+  const normalized = raw.trim().toLowerCase();
+  if (["true", "1", "yes", "on"].includes(normalized)) return true;
+  if (["false", "0", "no", "off"].includes(normalized)) return false;
+
+  throw new Error(`${name} must be a boolean value such as true or false.`);
+}
+
 function readCorsOrigins() {
   return readString("CORS_ORIGINS")
     .split(",")
@@ -70,11 +82,16 @@ const dbPoolSize = readNumber("DB_POOL_SIZE", DEFAULT_DB_POOL_SIZE, 1);
 const generatedDevJwtSecret = randomBytes(32).toString("hex");
 const jwtSecret = readString("JWT_SECRET", nodeEnv === "production" ? "" : generatedDevJwtSecret);
 const corsOrigins = readCorsOrigins();
+const smsProvider = readString("SMS_PROVIDER", "mock").toLowerCase() as SmsProvider;
 
 const startupErrors: string[] = [];
 
 if (corsOrigins.includes("*")) {
   startupErrors.push("CORS_ORIGINS must contain explicit origins, not '*'.");
+}
+
+if (!["mock", "tencent"].includes(smsProvider)) {
+  startupErrors.push("SMS_PROVIDER must be one of: mock, tencent.");
 }
 
 if (nodeEnv === "production") {
@@ -106,6 +123,10 @@ export const env = {
   jwtSecret,
   jwtExpiresIn: readString("JWT_EXPIRES_IN", DEFAULT_JWT_EXPIRES_IN),
   corsOrigins,
+  smsProvider,
+  enableImageUpload: readBoolean("ENABLE_IMAGE_UPLOAD", false),
+  enableVideoUpload: readBoolean("ENABLE_VIDEO_UPLOAD", false),
+  enableAdminMediaUpload: readBoolean("ENABLE_ADMIN_MEDIA_UPLOAD", true),
   uploadSizeLimitImage: readSizeBytes("UPLOAD_SIZE_LIMIT_IMAGE", DEFAULT_IMAGE_UPLOAD_LIMIT),
   uploadSizeLimitVideo: readSizeBytes("UPLOAD_SIZE_LIMIT_VIDEO", DEFAULT_VIDEO_UPLOAD_LIMIT),
   cosBucket: readString("COS_BUCKET"),

@@ -255,6 +255,18 @@ const LoginScreen = () => {
             </View>
           </View>
         )}
+
+        {mode !== 'bind' && (
+          <TouchableOpacity
+            style={styles.registerLink}
+            onPress={() => navigation.navigate('Register')}
+            disabled={verifying}
+          >
+            <Text style={styles.registerText}>
+              没有账号？<Text style={styles.registerTextAccent}>邀请码注册</Text>
+            </Text>
+          </TouchableOpacity>
+        )}
       </View>
     </KeyboardAvoidingView>
   );
@@ -386,6 +398,20 @@ const styles = StyleSheet.create({
     color: '#999',
     fontSize: 13,
     marginLeft: 6,
+  },
+  registerLink: {
+    alignSelf: 'center',
+    paddingVertical: 18,
+    paddingHorizontal: 12,
+    marginTop: 18,
+  },
+  registerText: {
+    color: '#999',
+    fontSize: 14,
+  },
+  registerTextAccent: {
+    color: '#FF8C00',
+    fontWeight: '600',
   },
 });
 

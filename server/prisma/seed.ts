@@ -63,6 +63,13 @@ const DEMO_USERS = [
   },
 ];
 
+const DEFAULT_INVITE_CODES = ["welcome1", "welcome2", "welcome3"];
+const envInviteCodes = (process.env.INVITE_CODES ?? "")
+  .split(",")
+  .map((code) => code.trim())
+  .filter(Boolean);
+const INVITE_CODES = Array.from(new Set([...DEFAULT_INVITE_CODES, ...envInviteCodes]));
+
 function coverFor(breed: RawBreed) {
   const folder = breed.type === "cat" ? "cats" : "dogs";
   return `${IMAGE_BASE}/${folder}/${breed.id}/01.jpg`;
@@ -78,6 +85,21 @@ function galleryFor(breed: RawBreed) {
 async function main() {
   const raw = fs.readFileSync(DATA_FILE, "utf8").replace(/^\uFEFF/, "");
   const breeds = JSON.parse(raw) as RawBreed[];
+
+  for (const code of INVITE_CODES) {
+    await prisma.inviteCode.upsert({
+      where: { code },
+      update: {
+        maxUses: 10,
+      },
+      create: {
+        code,
+        maxUses: 10,
+      },
+    });
+  }
+
+  console.log(`Seeded invite codes: ${INVITE_CODES.length}.`);
 
   for (const breed of breeds) {
     await prisma.breed.upsert({

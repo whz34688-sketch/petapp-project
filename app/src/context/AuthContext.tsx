@@ -5,6 +5,7 @@ import {
   guestLogin,
   loginWithPassword as loginWithPasswordRequest,
   logout as authLogout,
+  registerWithInvite,
   resetPassword as resetPasswordRequest,
   User,
   verifySmsCode,
@@ -20,6 +21,7 @@ interface AuthContextType {
   login: () => Promise<void>;
   loginWithSms: (phone: string, code: string) => Promise<{ token: string; user: User }>;
   loginWithPassword: (phone: string, password: string) => Promise<{ token: string; user: User }>;
+  register: (phone: string, inviteCode: string, password: string) => Promise<{ token: string; user: User }>;
   resetPassword: (phone: string, code: string, password: string) => Promise<{ token: string; user: User }>;
   bindPhone: (phone: string, code: string) => Promise<User>;
   logout: () => Promise<void>;
@@ -122,6 +124,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   };
 
+  const register = async (phone: string, inviteCode: string, password: string) => {
+    setIsLoading(true);
+    try {
+      const result = await registerWithInvite(phone, inviteCode, password);
+      setToken(result.token);
+      setUser(result.user);
+      setNetworkError(null);
+      return result;
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
   const resetPassword = async (phone: string, code: string, password: string) => {
     setIsLoading(true);
     try {
@@ -172,6 +187,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         login,
         loginWithSms,
         loginWithPassword,
+        register,
         resetPassword,
         bindPhone,
         logout,

@@ -2,6 +2,7 @@ import { Router } from "express";
 import { randomInt } from "node:crypto";
 import { z } from "zod";
 import { prisma } from "../db";
+import { env } from "../env";
 import { authRequired } from "../middleware/auth";
 import { asyncHandler, HttpError, requireAuthUser } from "../utils/http";
 import { signJwt } from "../utils/jwt";
@@ -28,6 +29,10 @@ const passwordSchema = z.string().min(6).max(64);
 
 const passwordLoginSchema = phoneSchema.extend({
   password: passwordSchema,
+});
+
+const inviteRegisterSchema = passwordLoginSchema.extend({
+  inviteCode: z.string().trim().min(1).max(64),
 });
 
 const passwordResetSchema = smsVerifySchema.extend({
@@ -68,6 +73,68 @@ async function consumeSmsCode(phone: string, code: string) {
     data: { used: true },
   });
 }
+
+router.post(
+  "/register",
+  asyncHandler(async (req, res) => {
+    const parsed = inviteRegisterSchema.safeParse(req.body);
+    if (!parsed.success) {
+      throw new HttpError(400, "手机号、邀请码或密码格式不正确", "VALIDATION_ERROR");
+    }
+
+    const now = new Date();
+    const result = await prisma.$transaction(async (tx) => {
+      const inviteCode = await tx.inviteCode.findUnique({
+        where: { code: parsed.data.inviteCode },
+      });
+
+      if (
+        !inviteCode ||
+        inviteCode.usedCount >= inviteCode.maxUses ||
+        (inviteCode.expiresAt && inviteCode.expiresAt <= now)
+      ) {
+        throw new HttpError(400, "邀请码无效或已过期", "INVALID_INVITE_CODE");
+      }
+
+      const existingUser = await tx.user.findUnique({
+        where: { phone: parsed.data.phone },
+        select: { id: true },
+      });
+      if (existingUser) {
+        throw new HttpError(409, "该手机号已注册", "PHONE_ALREADY_REGISTERED");
+      }
+
+      const consumed = await tx.inviteCode.updateMany({
+        where: {
+          id: inviteCode.id,
+          usedCount: { lt: inviteCode.maxUses },
+          OR: [{ expiresAt: null }, { expiresAt: { gt: now } }],
+        },
+        data: { usedCount: { increment: 1 } },
+      });
+      if (consumed.count !== 1) {
+        throw new HttpError(400, "邀请码无效或已过期", "INVALID_INVITE_CODE");
+      }
+
+      const user = await tx.user.create({
+        data: {
+          phone: parsed.data.phone,
+          passwordHash: await hashPassword(parsed.data.password),
+          nickname: `宠物用户${parsed.data.phone.slice(-4)}`,
+          authProvider: "invite",
+        },
+        select: authUserSelect,
+      });
+
+      return {
+        token: signJwt(user.id),
+        user,
+      };
+    });
+
+    res.status(201).json(result);
+  }),
+);
 
 router.post(
   "/login",
@@ -143,6 +210,10 @@ router.post(
 
     if (recentCode) {
       throw new HttpError(429, "验证码发送过于频繁，请稍后再试", "SMS_RATE_LIMITED");
+    }
+
+    if (env.smsProvider !== "mock") {
+      throw new HttpError(501, "短信服务暂未接入", "SMS_PROVIDER_NOT_IMPLEMENTED");
     }
 
     const code = generateSmsCode();
